@@ -1,0 +1,557 @@
+import type { ServiceItem } from "./types";
+
+export const SERVICES: ServiceItem[] = [
+  {
+    numeral: "01",
+    slug: "business-strategy",
+    title: "Business Strategy",
+    shortSummary:
+      "Long-horizon corporate strategy, market entry architecture, and competitive positioning for decisive leadership.",
+    overview:
+      "Senior leaders face capital-allocation choices under macroeconomic volatility, shifting regulation, and intensifying competition. Our Business Strategy practice partners with boards and executive committees to define where to compete, how to win, and how to sequence execution for durable institutional value.",
+    offerings: [
+      "Corporate & portfolio strategy formulation",
+      "Market entry, regional expansion, and corridor strategy (Africa, MENA, Europe)",
+      "Competitive intelligence and commercial due diligence",
+      "Business model architecture and revenue diversification",
+      "Board-level strategic planning retreats and scenario modelling",
+    ],
+    problemsSolved: [
+      "Fragmented strategic priorities across business units or geographies",
+      "Stalled growth in core markets without a disciplined expansion thesis",
+      "Uncertain capital allocation amid currency, regulatory, or sector disruption",
+      "Disconnect between long-term board ambition and annual operating plans",
+    ],
+    benefits: [
+      "Sharper capital allocation anchored in unit economics and risk-adjusted return",
+      "Board-aligned multi-year strategic roadmap with clear quarterly milestones",
+      "Defensible competitive positioning backed by primary market evidence",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Strategic Diagnostic",
+        description:
+          "Baseline financial performance, competitive dynamics, capability gaps, and macro risk exposure.",
+      },
+      {
+        phase: "02",
+        title: "Option Generation & Modelling",
+        description:
+          "Stress-test growth vectors, market-entry structures, and capital trade-offs across scenarios.",
+      },
+      {
+        phase: "03",
+        title: "Strategic Choice & Alignment",
+        description:
+          "Build executive and board consensus around clear priorities, KPIs, and governance cadence.",
+      },
+      {
+        phase: "04",
+        title: "Execution Architecture",
+        description:
+          "Translate strategic pillars into funded initiatives, owner scorecards, and PMO tracking.",
+      },
+    ],
+    heroImageSrc: "/images/corporate/african-strategy-whiteboard.jpg",
+    relatedCaseStudySlugs: ["debt-covenant-restructuring-commercial-liquidity"],
+    relatedInsightSlugs: ["cross-border-corridor-strategy-2026"],
+    seo: {
+      title: "Business Strategy Advisory | PBO Global Consults",
+      description:
+        "Corporate strategy, market entry, and portfolio architecture for CEOs, boards, and institutional investors across Abuja, Dubai, and London.",
+    },
+  },
+  {
+    numeral: "02",
+    slug: "marketing-and-brand-growth",
+    title: "Marketing & Brand Growth",
+    shortSummary:
+      "Institutional positioning, commercial growth engines, and revenue-aligned brand architecture for high-trust markets.",
+    overview:
+      "In corporate, financial, and institutional markets, brand equity is inseparable from commercial trust. We help organisations align market positioning, customer acquisition economics, and enterprise go-to-market systems so brand authority translates directly into pipeline velocity and margin resilience.",
+    offerings: [
+      "Corporate brand architecture and executive positioning",
+      "B2B & institutional go-to-market (GTM) strategy",
+      "Pricing strategy, commercial segmentation, and value proposition design",
+      "Customer experience (CX) diagnostics and retention systems",
+      "Omnichannel growth governance and marketing ROI attribution",
+    ],
+    problemsSolved: [
+      "Brand perception lagging behind actual institutional capability and scale",
+      "High acquisition costs with low enterprise conversion or retention",
+      "Inconsistent messaging across regional markets or product lines",
+      "Lack of commercial alignment between marketing, sales, and executive leadership",
+    ],
+    benefits: [
+      "Cohesive, internationally credible brand positioning across touchpoints",
+      "Disciplined go-to-market funnels tied to measurable commercial pipeline",
+      "Stronger pricing power and higher lifetime value across priority segments",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Market & Perception Audit",
+        description:
+          "Evaluate brand equity, buyer decision journeys, competitive positioning, and funnel conversion.",
+      },
+      {
+        phase: "02",
+        title: "Positioning & Architecture",
+        description:
+          "Define institutional narrative, value propositions by segment, and visual/verbal discipline.",
+      },
+      {
+        phase: "03",
+        title: "Commercial Engine Design",
+        description:
+          "Align pricing, channel mix, account-based outreach, and CRM governance.",
+      },
+      {
+        phase: "04",
+        title: "Activation & Attribution",
+        description:
+          "Launch priority campaigns with executive dashboards tracking pipeline and brand lift.",
+      },
+    ],
+    heroImageSrc: "/images/corporate/african-businesswoman-laptop.jpg",
+    relatedCaseStudySlugs: ["uk-healthcare-staffing-corridor-compliance"],
+    relatedInsightSlugs: ["institutional-trust-in-high-growth-markets"],
+    seo: {
+      title: "Marketing & Brand Growth | PBO Global Consults",
+      description:
+        "Enterprise positioning, go-to-market architecture, and commercial growth advisory for ambitious institutions.",
+    },
+  },
+  {
+    numeral: "03",
+    slug: "operations-management",
+    title: "Operations Management",
+    shortSummary:
+      "End-to-end operating discipline, supply-chain resilience, and cost structure optimisation at scale.",
+    overview:
+      "Strategy only compounds when operations deliver reliably under pressure. We redesign core workflows, procurement ecosystems, and service-delivery models to eliminate structural bottlenecks, protect unit margins, and build resilience against supply and demand shocks.",
+    offerings: [
+      "Target operating model (TOM) design and process re-engineering",
+      "Supply chain resilience, procurement governance, and vendor optimisation",
+      "Cost transformation and working-capital efficiency programmes",
+      "Service delivery standards, SLA governance, and quality management",
+      "Capital project delivery controls and operational PMO",
+    ],
+    problemsSolved: [
+      "Margin erosion driven by duplicative workflows and fragmented procurement",
+      "Chronic delivery delays, inventory imbalances, or vendor bottlenecks",
+      "Scaling friction where legacy processes break under higher transaction volumes",
+      "Limited visibility into operational unit costs and throughput bottlenecks",
+    ],
+    benefits: [
+      "Sustained operational cost efficiency without compromising service quality",
+      "Predictable delivery lead times and tighter working-capital discipline",
+      "Scalable processes supported by clear accountability and KPI cadence",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Value-Stream Mapping",
+        description:
+          "Trace end-to-end operational flows, cycle times, cost drivers, and failure points.",
+      },
+      {
+        phase: "02",
+        title: "Operating Model Redesign",
+        description:
+          "Eliminate non-value steps, streamline handoffs, and strengthen supplier governance.",
+      },
+      {
+        phase: "03",
+        title: "Pilot & Capability Transfer",
+        description:
+          "Validate redesigned workflows in live business units alongside frontline managers.",
+      },
+      {
+        phase: "04",
+        title: "Continuous Performance Cadence",
+        description:
+          "Embed visual management, SLA scorecards, and continuous improvement ownership.",
+      },
+    ],
+    heroImageSrc: "/images/office-dubai.jpg",
+    relatedCaseStudySlugs: ["enterprise-logistics-overhaul-27-percent-waste-reduction"],
+    relatedInsightSlugs: ["supply-chain-resilience-corridor-report"],
+    seo: {
+      title: "Operations Management Consulting | PBO Global Consults",
+      description:
+        "Operating model redesign, supply chain resilience, and disciplined cost transformation for enterprise and public-sector leaders.",
+    },
+  },
+  {
+    numeral: "04",
+    slug: "technology-and-digital-innovation",
+    title: "Technology & Digital Innovation",
+    shortSummary:
+      "Pragmatic digital architecture, enterprise systems modernisation, and AI-ready capability roadmaps.",
+    overview:
+      "Technology investments often under-deliver when treated purely as IT upgrades rather than business transformations. We advise executive teams on enterprise architecture, core system modernisation, cloud and AI adoption, and digital product governance, ensuring every technology pound or dollar earns a strategic return.",
+    offerings: [
+      "Enterprise IT & digital transformation strategy",
+      "Core systems & ERP modernisation advisory and vendor selection",
+      "Applied AI & automation readiness assessments and governance",
+      "Digital product strategy, platform architecture, and API ecosystems",
+      "Cyber-resilience governance and technology risk alignment",
+    ],
+    problemsSolved: [
+      "Disconnected legacy systems creating data silos and manual reconciliation",
+      "Over-budget technology initiatives lacking measurable business outcomes",
+      "Uncertainty around where AI and automation create genuine ROI vs. hype",
+      "Slow digital customer experiences lagging behind nimble competitors",
+    ],
+    benefits: [
+      "Vendor-neutral technology roadmaps anchored in commercial priorities",
+      "Faster, safer system modernisation with clear delivery governance",
+      "Enterprise readiness for scalable automation and data-driven workflows",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Architecture & Maturity Review",
+        description:
+          "Assess infrastructure, applications, data flows, cybersecurity posture, and IT spend.",
+      },
+      {
+        phase: "02",
+        title: "Target Digital Blueprint",
+        description:
+          "Define build-vs-buy choices, modular architecture, and prioritised use cases.",
+      },
+      {
+        phase: "03",
+        title: "Delivery & Vendor Governance",
+        description:
+          "Structure RFPs, stage-gate milestones, and cross-functional agile delivery pods.",
+      },
+      {
+        phase: "04",
+        title: "Adoption & Value Realisation",
+        description:
+          "Drive workforce adoption, decommissioning of legacy debt, and benefit tracking.",
+      },
+    ],
+    heroImageSrc: "/images/corporate/african-strategy-desk.jpg",
+    relatedCaseStudySlugs: ["cross-border-fintech-onboarding-velocity"],
+    relatedInsightSlugs: ["governed-ai-enterprise-playbook"],
+    seo: {
+      title: "Technology & Digital Innovation | PBO Global Consults",
+      description:
+        "Digital transformation, enterprise systems modernisation, and practical AI governance for executive teams.",
+    },
+  },
+  {
+    numeral: "05",
+    slug: "organisational-transformation",
+    title: "Organisational Transformation",
+    shortSummary:
+      "Governance restructuring, leadership alignment, culture change, and institutional turnaround execution.",
+    overview:
+      "Major strategic shifts fail when organisational structure, decision rights, and leadership culture remain anchored to the past. We guide boards, family-owned enterprises, and public institutions through complex restructurings, post-merger integrations, and leadership transitions with clarity and human precision.",
+    offerings: [
+      "Organisation design, span-of-control, and decision-rights governance",
+      "Executive leadership alignment and C-suite operating cadence",
+      "Enterprise change management and culture transformation",
+      "Family-business institutionalisation and succession governance",
+      "Transformation Management Office (TMO) design and execution tracking",
+    ],
+    problemsSolved: [
+      "Slow, politicised decision-making and unclear executive accountability",
+      "Change fatigue and frontline resistance during major restructurings",
+      "Founder-dependency bottlenecks in growing or generational enterprises",
+      "Culture clashes stalling post-acquisition integration",
+    ],
+    benefits: [
+      "Crisp governance charters, RACI clarity, and faster executive decisions",
+      "Sustained behavioural adoption across leadership and operational teams",
+      "Resilient institutional leadership pipelines ready for multi-generational scale",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Organisational Health Baseline",
+        description:
+          "Diagnose decision bottlenecks, structural overlaps, capability gaps, and culture signals.",
+      },
+      {
+        phase: "02",
+        title: "Governance & Structure Design",
+        description:
+          "Redesign reporting lines, committees, charters, and executive incentive alignment.",
+      },
+      {
+        phase: "03",
+        title: "Change Coalition & Communication",
+        description:
+          "Equip leaders to sponsor change visibly with transparent stakeholder engagement.",
+      },
+      {
+        phase: "04",
+        title: "Institutionalisation",
+        description:
+          "Embed new rituals, talent systems, and performance reviews into daily operations.",
+      },
+    ],
+    heroImageSrc: "/images/corporate/african-healthcare-director.jpg",
+    relatedCaseStudySlugs: ["uk-healthcare-staffing-corridor-compliance"],
+    relatedInsightSlugs: ["institutional-trust-in-high-growth-markets"],
+    seo: {
+      title: "Organisational Transformation | PBO Global Consults",
+      description:
+        "Governance design, executive alignment, and change management for complex corporate and institutional transitions.",
+    },
+  },
+  {
+    numeral: "06",
+    slug: "business-analytics",
+    title: "Business Analytics",
+    shortSummary:
+      "Executive decision intelligence, commercial forecasting, and enterprise data governance.",
+    overview:
+      "High-velocity organisations out-decide competitors before they out-spend them. Our Business Analytics practice transforms fragmented operational and financial records into trusted executive intelligence, combining commercial modelling, predictive analytics, and board-ready KPI architecture.",
+    offerings: [
+      "Executive KPI architecture and board decision dashboards",
+      "Customer profitability, churn, and pricing elasticity modelling",
+      "Demand forecasting and scenario simulation models",
+      "Enterprise data governance, lineage, and single-source-of-truth design",
+      "Analytics team capability building and operating model setup",
+    ],
+    problemsSolved: [
+      "Conflicting numbers across finance, operations, and commercial reports",
+      "Slow monthly reporting cycles delaying corrective management action",
+      "Under-monetised transaction and customer datasets",
+      "Strategic bets made on intuition rather than segmented unit economics",
+    ],
+    benefits: [
+      "Single, trusted executive view of revenue, margin, and operational risk",
+      "Earlier detection of commercial shifts and working-capital pressure",
+      "Decision-making discipline embedded across management tiers",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Decision-Back Diagnostic",
+        description:
+          "Identify the highest-value recurring decisions and audit underlying data quality.",
+      },
+      {
+        phase: "02",
+        title: "Semantic & Metric Layer",
+        description:
+          "Standardise KPI definitions across finance, commercial, and operational teams.",
+      },
+      {
+        phase: "03",
+        title: "Model & Dashboard Build",
+        description:
+          "Deploy forecasting models and role-specific executive intelligence views.",
+      },
+      {
+        phase: "04",
+        title: "Decision Cadence Integration",
+        description:
+          "Anchor weekly and monthly leadership reviews directly to live analytical outputs.",
+      },
+    ],
+    heroImageSrc: "/images/office-london.jpg",
+    relatedCaseStudySlugs: ["cross-border-fintech-onboarding-velocity"],
+    relatedInsightSlugs: ["governed-ai-enterprise-playbook"],
+    seo: {
+      title: "Business Analytics & Decision Intelligence | PBO Global Consults",
+      description:
+        "Executive KPI architecture, commercial modelling, and enterprise data governance for faster, evidence-led decisions.",
+    },
+  },
+  {
+    numeral: "07",
+    slug: "corporate-finance",
+    title: "Corporate Finance",
+    shortSummary:
+      "Capital structure advisory, financial modelling, balance-sheet resilience, and investor readiness.",
+    overview:
+      "Access to long-term capital requires both sound financial architecture and institutional credibility. We advise corporate boards, CFOs, and sponsors on capital structure optimisation, debt and equity readiness, treasury resilience, and complex financial modelling.",
+    offerings: [
+      "Capital structure optimisation and balance-sheet restructuring advisory",
+      "Investor-grade financial modelling and valuation analysis",
+      "Capital raising readiness (equity, debt, DFI, and blended finance)",
+      "Working capital, liquidity management, and FX risk frameworks",
+      "Financial governance, treasury controls, and board reporting enhancement",
+    ],
+    problemsSolved: [
+      "Sub-optimal debt-equity mix straining cash flows during rate or FX volatility",
+      "Financial models that fail institutional investor or lender due diligence",
+      "Fragmented treasury visibility across multi-currency subsidiaries",
+      "Long fundraising timelines due to incomplete data-room and governance readiness",
+    ],
+    benefits: [
+      "Bankable, stress-tested financial projections aligned with institutional standards",
+      "Improved cost of capital and stronger lender/investor confidence",
+      "Resilient liquidity and FX risk governance across market cycles",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Balance-Sheet & Cash Diagnostic",
+        description:
+          "Analyse capital structure, debt covenants, cash conversion, and FX exposure.",
+      },
+      {
+        phase: "02",
+        title: "Integrated Financial Modelling",
+        description:
+          "Construct dynamic 3-statement models with sensitivity and downside scenarios.",
+      },
+      {
+        phase: "03",
+        title: "Structuring & Data-Room Readiness",
+        description:
+          "Prepare investment memoranda, governance documentation, and lender packages.",
+      },
+      {
+        phase: "04",
+        title: "Transaction & Covenant Support",
+        description:
+          "Support executive teams through term-sheet evaluation and post-close reporting.",
+      },
+    ],
+    heroImageSrc: "/images/corporate/african-finance-director.jpg",
+    relatedCaseStudySlugs: ["debt-covenant-restructuring-commercial-liquidity"],
+    relatedInsightSlugs: ["cross-border-corridor-strategy-2026"],
+    seo: {
+      title: "Corporate Finance Advisory | PBO Global Consults",
+      description:
+        "Capital structure optimisation, institutional financial modelling, and fundraising readiness across Africa, MENA, and Europe.",
+    },
+  },
+  {
+    numeral: "08",
+    slug: "mergers-and-acquisitions",
+    title: "Mergers & Acquisitions",
+    shortSummary:
+      "End-to-end transaction strategy, commercial due diligence, valuation discipline, and post-merger integration.",
+    overview:
+      "Transactions create or destroy enterprise value long before signing and in the first 100 days after close. PBO Global Consults supports corporate acquirers, private investors, and divesting owners across the full M&A lifecycle with disciplined commercial diligence, synergy quantification, and integration execution.",
+    offerings: [
+      "M&A growth thesis and target screening across priority corridors",
+      "Commercial, operational, and strategic due diligence",
+      "Synergy valuation and Day-1 readiness planning",
+      "Post-Merger Integration (PMI) management office and 100-day execution",
+      "Carve-out, divestiture separation, and exit-readiness preparation",
+    ],
+    problemsSolved: [
+      "Overstated revenue or cost synergies that fail to materialise post-close",
+      "Blind spots in target market dynamics, customer concentration, or operations",
+      "Value leakage from slow, uncoordinated Day-1 and 100-day integration",
+      "Incomplete carve-out separation plans delaying deal closure",
+    ],
+    benefits: [
+      "Rigorous, unbiased commercial conviction ahead of binding bids",
+      "Protected Day-1 business continuity for customers, talent, and systems",
+      "Tracked synergy capture anchored to clear P&L accountability",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Thesis & Target Origination",
+        description:
+          "Align acquisition criteria with corporate strategy and screen actionable targets.",
+      },
+      {
+        phase: "02",
+        title: "Commercial & Operational Diligence",
+        description:
+          "Validate market growth, competitive moat, operational risks, and synergy upside.",
+      },
+      {
+        phase: "03",
+        title: "Day-1 & Integration Blueprint",
+        description:
+          "Design governance, legal/IT readiness, retention plans, and 100-day milestones.",
+      },
+      {
+        phase: "04",
+        title: "PMI Execution & Synergy Tracking",
+        description:
+          "Drive integration workstreams and verify realised EBITDA and growth impact.",
+      },
+    ],
+    heroImageSrc: "/images/corporate/african-executives-deals.jpg",
+    relatedCaseStudySlugs: ["debt-covenant-restructuring-commercial-liquidity"],
+    relatedInsightSlugs: ["cross-border-corridor-strategy-2026"],
+    seo: {
+      title: "Mergers & Acquisitions Advisory | PBO Global Consults",
+      description:
+        "Commercial due diligence, transaction strategy, and 100-day post-merger integration for corporate and institutional buyers.",
+    },
+  },
+  {
+    numeral: "09",
+    slug: "sustainability-and-esg",
+    title: "Sustainability & ESG",
+    shortSummary:
+      "Bankable ESG frameworks, transition strategy, regulatory alignment, and measurable impact governance.",
+    overview:
+      "Global capital markets, development finance institutions, and multinational supply chains increasingly price sustainability into cost of capital and market access. We help organisations move beyond compliance checklists to embed credible ESG governance, decarbonisation pathways, and measurable social impact.",
+    offerings: [
+      "Materiality assessments and board-level ESG strategy",
+      "ISSB / CSRD / GRI-aligned reporting readiness and governance",
+      "Climate transition planning and decarbonisation roadmaps",
+      "Sustainable finance and green/social bond framework advisory",
+      "Supply-chain ESG due diligence and community impact architecture",
+    ],
+    problemsSolved: [
+      "Fragmented sustainability reporting failing international investor scrutiny",
+      "Inability to unlock green, blended, or DFI-backed financing pools",
+      "Exposure to cross-border regulatory shifts across UK, EU, and MENA markets",
+      "ESG commitments disconnected from core operational KPIs and budgets",
+    ],
+    benefits: [
+      "Credible, audit-ready ESG governance aligned with international standards",
+      "Improved access to sustainable and institutional capital corridors",
+      "Operational resilience through energy, resource, and governance discipline",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Materiality & Baseline Audit",
+        description:
+          "Map material environmental, social, and governance risks across operations and value chain.",
+      },
+      {
+        phase: "02",
+        title: "Strategy & Target Setting",
+        description:
+          "Establish realistic, science- and capital-aligned KPIs and transition pathways.",
+      },
+      {
+        phase: "03",
+        title: "Governance & Data Controls",
+        description:
+          "Embed board oversight, policy frameworks, and auditable ESG data collection.",
+      },
+      {
+        phase: "04",
+        title: "Disclosure & Capital Alignment",
+        description:
+          "Publish investor-grade disclosures and align initiatives with sustainable financing.",
+      },
+    ],
+    heroImageSrc: "/images/corporate/african-global-corridor.jpg",
+    relatedCaseStudySlugs: ["enterprise-logistics-overhaul-27-percent-waste-reduction"],
+    relatedInsightSlugs: ["esg-capital-access-emerging-markets"],
+    seo: {
+      title: "Sustainability & ESG Advisory | PBO Global Consults",
+      description:
+        "ESG strategy, regulatory reporting readiness, and sustainable capital advisory across Africa, MENA, and Europe.",
+    },
+  },
+];
+
+export function getServiceBySlug(slug: string): ServiceItem | undefined {
+  return SERVICES.find((s) => s.slug === slug);
+}
