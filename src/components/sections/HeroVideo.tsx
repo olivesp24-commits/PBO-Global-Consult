@@ -2,13 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import {
-  useCallback,
-  useEffect,
-  useRef,
-  useState,
-  useSyncExternalStore,
-} from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 
 export type HeroVideoProps = {
@@ -26,41 +20,6 @@ export type HeroVideoProps = {
   secondaryCta?: { label: string; href: string };
 };
 
-function subscribeMedia(callback: () => void) {
-  const mql = window.matchMedia("(prefers-reduced-motion: reduce)");
-  mql.addEventListener("change", callback);
-  const conn = (
-    navigator as Navigator & {
-      connection?: EventTarget & {
-        saveData?: boolean;
-        effectiveType?: string;
-      };
-    }
-  ).connection;
-  conn?.addEventListener?.("change", callback);
-  return () => {
-    mql.removeEventListener("change", callback);
-    conn?.removeEventListener?.("change", callback);
-  };
-}
-
-function getAllowVideoSnapshot(): boolean {
-  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const conn = (
-    navigator as Navigator & {
-      connection?: { saveData?: boolean; effectiveType?: string };
-    }
-  ).connection;
-  const constrained =
-    conn?.saveData === true ||
-    ["slow-2g", "2g"].includes(conn?.effectiveType ?? "");
-  return !reduced && !constrained;
-}
-
-function getAllowVideoServerSnapshot(): boolean {
-  return false;
-}
-
 export function HeroVideo({
   headline = "Complexity and Urgency. Simplified.",
   subcopy = "A strategic management consulting and corporate advisory firm helping organisations navigate complexity, unlock opportunities and achieve sustainable business growth.",
@@ -74,23 +33,20 @@ export function HeroVideo({
   secondaryCta = { label: "Explore Our Services", href: "/services" },
 }: HeroVideoProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const allowVideo = useSyncExternalStore(
-    subscribeMedia,
-    getAllowVideoSnapshot,
-    getAllowVideoServerSnapshot
-  );
-  const [playing, setPlaying] = useState(false);
+  const [playing, setPlaying] = useState(true);
   const [videoReady, setVideoReady] = useState(false);
 
-  // Start playback once allowed (muted autoplay is permitted by browsers).
+  // Start playback on mount (muted autoplay is permitted by browsers).
   useEffect(() => {
-    if (!allowVideo) return;
     const v = videoRef.current;
     if (!v) return;
     v.play()
-      .then(() => setPlaying(true))
+      .then(() => {
+        setVideoReady(true);
+        setPlaying(true);
+      })
       .catch(() => setPlaying(false));
-  }, [allowVideo]);
+  }, []);
 
   const toggle = useCallback(() => {
     const v = videoRef.current;
@@ -140,36 +96,36 @@ export function HeroVideo({
       />
 
       {/* Video layer */}
-      {allowVideo && (
-        <video
-          ref={videoRef}
-          className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          poster={poster}
-          aria-hidden="true"
-          tabIndex={-1}
-          onCanPlay={() => setVideoReady(true)}
-          onError={() => {
-            setVideoReady(false);
-            setPlaying(false);
-          }}
-          onPlay={() => setPlaying(true)}
-          onPause={() => setPlaying(false)}
-        >
-          {sources.map((s) => (
-            <source key={s.src} src={s.src} type={s.type} />
-          ))}
-        </video>
-      )}
+      <video
+        ref={videoRef}
+        src={sources[0]?.src}
+        className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="auto"
+        poster={poster}
+        aria-hidden="true"
+        tabIndex={-1}
+        onCanPlay={() => setVideoReady(true)}
+        onLoadedData={() => setVideoReady(true)}
+        onError={() => {
+          setVideoReady(false);
+          setPlaying(false);
+        }}
+        onPlay={() => setPlaying(true)}
+        onPause={() => setPlaying(false)}
+      >
+        {sources.slice(1).map((s) => (
+          <source key={s.src} src={s.src} type={s.type} />
+        ))}
+      </video>
 
       {/* Navy overlay: strong on the left for text, opens up on the right */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950/90 via-navy-950/60 to-navy-950/20 md:from-navy-950/85 md:via-navy-950/55"
+        className="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950/85 via-navy-950/45 to-navy-950/15 md:from-navy-950/80 md:via-navy-950/40"
       />
       {/* Bottom fade into the next section */}
       <div
@@ -232,7 +188,7 @@ export function HeroVideo({
       </div>
 
       {/* Pause / play control (WCAG 2.2.2: moving content over 5s needs a pause) */}
-      {allowVideo && videoReady && (
+      {videoReady && (
         <button
           type="button"
           onClick={toggle}
