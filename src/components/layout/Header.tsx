@@ -86,7 +86,7 @@ export function Header() {
     }, 150);
   };
 
-  const isTransparent = !scrolled && !megaOpen;
+  const isTransparent = !scrolled;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -161,7 +161,7 @@ export function Header() {
       )}
     >
       {/* Top Executive Corridor Micro-Bar (visible at top of hero, collapses on scroll) */}
-      {!scrolled && !megaOpen ? (
+      {!scrolled ? (
         <div className="hidden lg:block border-b border-white/10 bg-[var(--navy-950)]/40 backdrop-blur-xs">
           <div className="pbo-container flex h-9 items-center justify-between text-[11px] font-mono tracking-[0.12em] uppercase text-[var(--text-inverse-muted)]">
             <div className="flex items-center gap-4">
