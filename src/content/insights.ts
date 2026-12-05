@@ -146,7 +146,7 @@ export const INSIGHTS: InsightItem[] = [
     title:
       "Bankable Sustainability: Aligning ESG Governance With International Capital Requirements",
     category: "Market Analysis",
-    author: "Bukola Johnson",
+    author: "Bukola Akinyemi",
     authorRole: "Chief Marketing Officer & Head of HR",
     publishedAt: "2026-09-25",
     readTime: "6 min read",

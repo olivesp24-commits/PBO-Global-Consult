@@ -87,8 +87,8 @@ export const LEADERSHIP_TEAM: LeaderProfile[] = [
     isPlaceholder: false,
   },
   {
-    slug: "bukola-johnson",
-    name: "Bukola Johnson",
+    slug: "bukola-akinyemi",
+    name: "Bukola Akinyemi",
     role: "Chief Marketing Officer & Head of HR",
     qualifications: [
       "Key Account Portfolio Management",
@@ -98,11 +98,11 @@ export const LEADERSHIP_TEAM: LeaderProfile[] = [
     experienceSummary:
       "Leading enterprise market positioning and institutional customer retention. Specializes in key account portfolio management, customer journey optimization, and human resource development for high-performing organizations.",
     fullBio: [
-      "Bukola Johnson serves as Chief Marketing Officer & Head of HR, heading PBO's Marketing & People Operations Desk.",
+      "Bukola Akinyemi serves as Chief Marketing Officer & Head of HR, heading PBO's Marketing & People Operations Desk.",
       "She advises client organizations on commercial brand authority, key-account retention architecture, customer journey optimization, and high-performance talent systems.",
     ],
-    photoSrc: "/images/team/bukola-johnson.jpg",
-    photoAlt: "Portrait of Bukola Johnson, Chief Marketing Officer and Head of HR at PBO Global Consults",
+    photoSrc: "/images/team/bukola-akinyemi.jpg",
+    photoAlt: "Portrait of Bukola Akinyemi, Chief Marketing Officer and Head of HR at PBO Global Consults",
     order: 5,
     isPlaceholder: false,
   },
