@@ -126,4 +126,24 @@ export const LEADERSHIP_TEAM: LeaderProfile[] = [
     order: 6,
     isPlaceholder: false,
   },
+  {
+    slug: "tella-makuat",
+    name: "Tella Makuat",
+    role: "Managing Director, United Kingdom Office",
+    qualifications: [
+      "UK & European Institutional Governance",
+      "Cross-Border M&A & Regulatory Structuring",
+      "Healthcare, Tech & Capital Markets Advisory",
+    ],
+    experienceSummary:
+      "Managing Director steering PBO's London Executive Office across the United Kingdom and European markets. Specializes in institutional governance, regulatory compliance architecture, cross-border M&A, and UK and West Africa commercial corridors.",
+    fullBio: [
+      "Tella Makuat serves as Managing Director of PBO Global Consults' United Kingdom Office, leading European corporate advisory, institutional partnerships, and regulatory structuring mandates from London.",
+      "He directs UK market entry, governance assurance, cross-border transactions, and bilateral operating corridors linking British enterprises with West Africa and the Gulf.",
+    ],
+    photoSrc: "/images/team/tella-makuat.jpg",
+    photoAlt: "Portrait of Tella Makuat, Managing Director, United Kingdom Office at PBO Global Consults",
+    order: 7,
+    isPlaceholder: false,
+  },
 ];
