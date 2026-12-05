@@ -1,7 +1,6 @@
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
@@ -13,7 +12,6 @@ import { CASE_STUDIES } from "@/content/case-studies";
 import { INSIGHTS } from "@/content/insights";
 import { getServiceBySlug, SERVICES } from "@/content/services";
 import { SITE_CONFIG } from "@/content/site";
-import { cn } from "@/lib/utils";
 
 export async function generateStaticParams() {
   return SERVICES.map((service) => ({ slug: service.slug }));
@@ -117,44 +115,8 @@ export default async function ServiceDetailPage({
       <section className="bg-[var(--ivory-50)] pbo-section border-b border-[var(--border)]">
         <div className="pbo-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-            {/* Sticky Left Practice Directory Sidebar */}
+            {/* Sticky Left Advisory Desk Callout Sidebar */}
             <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-28 lg:self-start">
-              <div className="rounded-[10px] border border-[var(--border)] bg-[var(--surface)] p-6">
-                <Eyebrow>All Advisory Practices</Eyebrow>
-                <nav aria-label="Services directory" className="mt-4 space-y-2">
-                  {SERVICES.map((item) => {
-                    const isActive = item.slug === service.slug;
-                    return (
-                      <Link
-                        key={item.slug}
-                        href={`/services/${item.slug}`}
-                        className={cn(
-                          "flex items-center justify-between gap-3 rounded-[8px] border px-4 py-3 text-[14px] font-medium transition-all duration-300",
-                          isActive
-                            ? "border-[var(--navy-900)] bg-[var(--navy-900)] text-[var(--ivory-50)]"
-                            : "border-[var(--border)] bg-[var(--ivory-50)] text-[var(--navy-900)] hover:border-[var(--gold-500)] hover:translate-x-1"
-                        )}
-                      >
-                        <span className="flex items-center gap-2.5">
-                          <span
-                            className={cn(
-                              "font-mono text-[12px]",
-                              isActive
-                                ? "text-[var(--gold-400)]"
-                                : "text-[var(--gold-700)]"
-                            )}
-                          >
-                            {item.numeral}
-                          </span>
-                          <span>{item.title}</span>
-                        </span>
-                        <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                      </Link>
-                    );
-                  })}
-                </nav>
-              </div>
-
               {/* Direct Partner Callout Card */}
               <div className="rounded-[10px] border border-[var(--border-inverse)] bg-[var(--navy-900)] p-7 text-[var(--ivory-50)]">
                 <Eyebrow inverse>Confidential Advisory</Eyebrow>
