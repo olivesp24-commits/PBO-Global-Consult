@@ -49,7 +49,7 @@ export const INSIGHTS: InsightItem[] = [
     title:
       "From Experimentation to Governed Value: Enterprise AI & Decision Analytics",
     category: "White Paper",
-    author: "Adeniyi (Felix) Olajesu (CMD)",
+    author: "Femi Adebaye",
     authorRole: "Chief Executive Officer, Strategy & Analytics",
     publishedAt: "2026-11-04",
     readTime: "9 min read",

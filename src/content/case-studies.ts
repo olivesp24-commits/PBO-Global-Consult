@@ -135,7 +135,7 @@ export const CASE_STUDIES: CaseStudyItem[] = [
       "Eliminated onboarding abandonment bottlenecks and unlocked scalable diaspora payment acquisition without compromising compliance.",
     imageSrc: "/images/corporate/african-strategy-desk.jpg",
     imageAlt: "Technology and analytics advisor evaluating digital platform architecture",
-    verifiedBy: "Adeniyi (Felix) Olajesu (CMD), CEO",
+    verifiedBy: "Femi Adebaye, CEO",
     verifiedDate: "2026-11-28",
     status: "published",
     isPlaceholder: false,

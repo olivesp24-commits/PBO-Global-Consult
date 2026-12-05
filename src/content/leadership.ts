@@ -27,8 +27,8 @@ export const LEADERSHIP_TEAM: LeaderProfile[] = [
     isPlaceholder: false,
   },
   {
-    slug: "adeniyi-felix-olajesu",
-    name: "Adeniyi (Felix) Olajesu (CMD)",
+    slug: "femi-adebaye",
+    name: "Femi Adebaye",
     role: "Chief Executive Officer (CEO)",
     qualifications: [
       "Certified Management Director (CMD)",
@@ -38,11 +38,11 @@ export const LEADERSHIP_TEAM: LeaderProfile[] = [
     experienceSummary:
       "Chief Executive Officer steering PBO's multi-regional consulting operations, data-driven business development models, client relationship frameworks, and agile leadership for corporate and institutional mandates.",
     fullBio: [
-      "As Chief Executive Officer of PBO Global Consults, Adeniyi (Felix) Olajesu (CMD) oversees multi-regional advisory execution across the Abuja, Dubai, and London desks.",
+      "As Chief Executive Officer of PBO Global Consults, Femi Adebaye oversees multi-regional advisory execution across the Abuja, Dubai, and London desks.",
       "He leads PBO's data-driven business development models, executive relationship governance, and real-time business intelligence capabilities for corporate and institutional clients.",
     ],
-    photoSrc: "/images/team/adeniyi-olajesu.jpg",
-    photoAlt: "Portrait of Adeniyi (Felix) Olajesu (CMD), Chief Executive Officer of PBO Global Consults",
+    photoSrc: "/images/team/femi-adebaye.jpg",
+    photoAlt: "Portrait of Femi Adebaye, Chief Executive Officer of PBO Global Consults",
     order: 2,
     isPlaceholder: false,
   },
