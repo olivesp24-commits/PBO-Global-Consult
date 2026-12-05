@@ -67,60 +67,65 @@ export const SERVICES: ServiceItem[] = [
     slug: "marketing-and-brand-growth",
     title: "Marketing & Brand Growth",
     shortSummary:
-      "Institutional positioning, commercial growth engines, and revenue-aligned brand architecture for high-trust markets.",
+      "Transforming market presence into measurable business growth through brand strategy, market intelligence, customer engagement, and commercial execution.",
     overview:
-      "In corporate, financial, and institutional markets, brand equity is inseparable from commercial trust. We help organisations align market positioning, customer acquisition economics, and enterprise go-to-market systems so brand authority translates directly into pipeline velocity and margin resilience.",
+      "In an increasingly competitive marketplace, businesses need more than visibility. They need a clear brand identity, a compelling market position, a well-defined audience, and a marketing strategy that translates attention into commercial results.",
     offerings: [
-      "Corporate brand architecture and executive positioning",
-      "B2B & institutional go-to-market (GTM) strategy",
-      "Pricing strategy, commercial segmentation, and value proposition design",
-      "Customer experience (CX) diagnostics and retention systems",
-      "Omnichannel growth governance and marketing ROI attribution",
+      "Brand Strategy & Positioning",
+      "Brand Development & Identity Advisory",
+      "Marketing Strategy & Planning",
+      "Digital Marketing Strategy",
+      "Market Research & Customer Intelligence",
+      "Customer Acquisition & Retention Strategy",
+      "Corporate Communications & Public Relations",
+      "Marketing Campaign Development",
+      "Business Development & Market Expansion",
+      "Marketing Performance & Growth Analytics",
     ],
     problemsSolved: [
-      "Brand perception lagging behind actual institutional capability and scale",
-      "High acquisition costs with low enterprise conversion or retention",
-      "Inconsistent messaging across regional markets or product lines",
-      "Lack of commercial alignment between marketing, sales, and executive leadership",
+      "Weak or inconsistent brand positioning",
+      "Limited market visibility and brand recognition",
+      "Difficulty reaching the right customer segments",
+      "Low customer engagement and conversion rates",
     ],
     benefits: [
-      "Cohesive, internationally credible brand positioning across touchpoints",
-      "Disciplined go-to-market funnels tied to measurable commercial pipeline",
-      "Stronger pricing power and higher lifetime value across priority segments",
+      "Stronger brand positioning and market differentiation",
+      "More effective customer acquisition and stronger retention",
+      "Data-informed marketing decisions tied to sustainable growth",
     ],
     process: [
       {
         phase: "01",
-        title: "Market & Perception Audit",
+        title: "Brand & Market Assessment",
         description:
-          "Evaluate brand equity, buyer decision journeys, competitive positioning, and funnel conversion.",
+          "Evaluate brand position, market presence, customer perception, competitive environment, and marketing performance.",
       },
       {
         phase: "02",
-        title: "Positioning & Architecture",
+        title: "Strategy Development",
         description:
-          "Define institutional narrative, value propositions by segment, and visual/verbal discipline.",
+          "Define brand positioning, target audiences, value proposition, marketing priorities, and communication direction.",
       },
       {
         phase: "03",
-        title: "Commercial Engine Design",
+        title: "Market Activation & Growth Planning",
         description:
-          "Align pricing, channel mix, account-based outreach, and CRM governance.",
+          "Translate strategy into actionable campaign planning, customer acquisition priorities, and channel execution.",
       },
       {
         phase: "04",
-        title: "Activation & Attribution",
+        title: "Performance & Continuous Improvement",
         description:
-          "Launch priority campaigns with executive dashboards tracking pipeline and brand lift.",
+          "Establish performance indicators, monitor outcomes, evaluate effectiveness, and refine strategy for growth.",
       },
     ],
-    heroImageSrc: "/images/corporate/african-businesswoman-laptop.jpg",
-    relatedCaseStudySlugs: ["uk-healthcare-staffing-corridor-compliance"],
+    heroImageSrc: "/images/services/marketing-brand-hero.jpg",
+    relatedCaseStudySlugs: [],
     relatedInsightSlugs: ["institutional-trust-in-high-growth-markets"],
     seo: {
       title: "Marketing & Brand Growth | PBO Global Consults",
       description:
-        "Enterprise positioning, go-to-market architecture, and commercial growth advisory for ambitious institutions.",
+        "Transforming market presence into measurable business growth with strategic marketing, brand positioning, customer intelligence, and growth analytics.",
     },
   },
   {

@@ -4,6 +4,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
+import { MarketingBrandGrowthContent } from "@/components/sections/MarketingBrandGrowthContent";
 import { ButtonLink } from "@/components/ui/Button";
 import { CaseStudyCard, InsightCard } from "@/components/ui/Cards";
 import { Eyebrow, SectionHeader } from "@/components/ui/Primitives";
@@ -107,11 +108,17 @@ export default async function ServiceDetailPage({
         description={service.shortSummary}
         imageSrc={service.heroImageSrc}
         imageAlt={`${service.title} advisory practice`}
-        imagePosition="upper"
+        imagePosition={
+          service.slug === "marketing-and-brand-growth" ? "center" : "upper"
+        }
       />
 
-      {/* Main Service Narrative */}
-      <section className="bg-[var(--ivory-50)] pbo-section border-b border-[var(--border)]">
+      {service.slug === "marketing-and-brand-growth" ? (
+        <MarketingBrandGrowthContent />
+      ) : (
+        <>
+          {/* Main Service Narrative */}
+          <section className="bg-[var(--ivory-50)] pbo-section border-b border-[var(--border)]">
         <div className="pbo-container">
           <div className="max-w-5xl mx-auto space-y-12">
               <Reveal>
@@ -270,8 +277,10 @@ export default async function ServiceDetailPage({
               ))}
             </div>
           </div>
-        </section>
-      ) : null}
+          </section>
+        ) : null}
+        </>
+      )}
 
       <CTABand
         title={`Discuss ${service.title} with a Senior Partner.`}
