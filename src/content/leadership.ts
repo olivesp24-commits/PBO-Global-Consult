@@ -106,4 +106,24 @@ export const LEADERSHIP_TEAM: LeaderProfile[] = [
     order: 5,
     isPlaceholder: false,
   },
+  {
+    slug: "ransom-al-mansoori",
+    name: "Ransom Al-Mansoori",
+    role: "Managing Director, Dubai Office",
+    qualifications: [
+      "MENA Cross-Border Capital & Sovereign Advisory",
+      "Corporate Structuring & Free Zone Governance",
+      "Bilateral Trade & M&A Syndication",
+    ],
+    experienceSummary:
+      "Managing Director leading PBO's Dubai Corporate Hub and MENA advisory desk. Specializes in cross-border capital syndication, regional market entry, sovereign partnerships, and commercial expansion across the Gulf and West African corridors.",
+    fullBio: [
+      "Ransom Al-Mansoori serves as Managing Director of PBO Global Consults' Dubai Office, directing MENA client mandates and regional institutional relationships from Business Bay.",
+      "He leads cross-border market entry, joint-venture structuring, capital syndication, and executive advisory connecting Gulf enterprises with African and European growth corridors.",
+    ],
+    photoSrc: "/images/team/ransom-al-mansoori.jpg",
+    photoAlt: "Portrait of Ransom Al-Mansoori, Managing Director, Dubai Office at PBO Global Consults",
+    order: 6,
+    isPlaceholder: false,
+  },
 ];
