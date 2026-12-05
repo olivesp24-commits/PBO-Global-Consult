@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { trackEvent } from "@/lib/analytics";
 
 export type HeroVideoProps = {
@@ -33,44 +33,23 @@ export function HeroVideo({
   secondaryCta = { label: "Explore Our Services", href: "/services" },
 }: HeroVideoProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const [playing, setPlaying] = useState(true);
-  const [videoReady, setVideoReady] = useState(false);
 
   // Start playback on mount (muted autoplay is permitted by browsers).
   useEffect(() => {
     const v = videoRef.current;
     if (!v) return;
-    v.play()
-      .then(() => {
-        setVideoReady(true);
-        setPlaying(true);
-      })
-      .catch(() => setPlaying(false));
+    v.play().catch(() => {});
   }, []);
 
-  const toggle = useCallback(() => {
-    const v = videoRef.current;
-    if (!v) return;
-    if (v.paused) {
-      v.play()
-        .then(() => {
-          setPlaying(true);
-          trackEvent("hero_video_played", { location: "home_hero" });
-        })
-        .catch(() => {});
-    } else {
-      v.pause();
-      setPlaying(false);
-    }
-  }, []);
-
-  // Pause when the tab is hidden to save battery/data.
+  // Pause when the tab is hidden to save battery/data and resume when visible.
   useEffect(() => {
     const onVis = () => {
       const v = videoRef.current;
-      if (document.hidden && v && !v.paused) {
+      if (!v) return;
+      if (document.hidden && !v.paused) {
         v.pause();
-        setPlaying(false);
+      } else if (!document.hidden && v.paused) {
+        v.play().catch(() => {});
       }
     };
     document.addEventListener("visibilitychange", onVis);
@@ -108,14 +87,6 @@ export function HeroVideo({
         poster={poster}
         aria-hidden="true"
         tabIndex={-1}
-        onCanPlay={() => setVideoReady(true)}
-        onLoadedData={() => setVideoReady(true)}
-        onError={() => {
-          setVideoReady(false);
-          setPlaying(false);
-        }}
-        onPlay={() => setPlaying(true)}
-        onPause={() => setPlaying(false)}
       >
         {sources.slice(1).map((s) => (
           <source key={s.src} src={s.src} type={s.type} />
@@ -186,28 +157,6 @@ export function HeroVideo({
           </div>
         </div>
       </div>
-
-      {/* Pause / play control (WCAG 2.2.2: moving content over 5s needs a pause) */}
-      {videoReady && (
-        <button
-          type="button"
-          onClick={toggle}
-          aria-pressed={!playing}
-          aria-label={playing ? "Pause background video" : "Play background video"}
-          className="absolute bottom-6 right-6 flex h-11 w-11 items-center justify-center rounded-full border border-ivory-50/40 bg-navy-950/50 text-ivory-50 transition-colors duration-150 hover:border-gold-500 hover:text-gold-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory-50 md:bottom-10 md:right-12 cursor-pointer"
-        >
-          {playing ? (
-            <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
-              <rect x="2" y="1" width="3.5" height="12" fill="currentColor" />
-              <rect x="8.5" y="1" width="3.5" height="12" fill="currentColor" />
-            </svg>
-          ) : (
-            <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
-              <path d="M3 1.5v11l9-5.5z" fill="currentColor" />
-            </svg>
-          )}
-        </button>
-      )}
     </section>
   );
 }
