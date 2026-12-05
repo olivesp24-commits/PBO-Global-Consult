@@ -103,7 +103,6 @@ export default async function ServiceDetailPage({
           { label: "Services", href: "/services" },
           { label: service.title },
         ]}
-        eyebrow={`Practice ${service.numeral}`}
         title={service.title}
         description={service.shortSummary}
         imageSrc={service.heroImageSrc}

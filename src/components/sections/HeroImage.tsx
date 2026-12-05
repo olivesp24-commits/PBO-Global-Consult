@@ -15,7 +15,7 @@ export function HeroImage({
   imagePosition = "center",
 }: {
   breadcrumbs?: BreadcrumbItem[];
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   description: string;
   imageSrc: string;
@@ -41,8 +41,12 @@ export function HeroImage({
 
       <div className="pbo-container relative z-10 w-full text-center flex flex-col items-center">
         <Reveal delay={0.05} className="max-w-4xl mx-auto">
-          <Eyebrow inverse>{eyebrow}</Eyebrow>
-          <h1 className="type-h1 mt-4 text-[var(--ivory-50)]">{title}</h1>
+          {eyebrow ? <Eyebrow inverse>{eyebrow}</Eyebrow> : null}
+          <h1
+            className={`type-h1 text-[var(--ivory-50)] ${eyebrow ? "mt-4" : ""}`}
+          >
+            {title}
+          </h1>
           <div
             aria-hidden="true"
             className="mx-auto mt-7 h-[2px] w-20 bg-[var(--gold-500)]"
