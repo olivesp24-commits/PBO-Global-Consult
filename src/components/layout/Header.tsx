@@ -394,7 +394,7 @@ export function Header() {
                         }
                         className="flex w-full min-h-[56px] items-center justify-between py-3 text-left font-display text-[26px] font-medium text-[var(--ivory-50)] cursor-pointer"
                       >
-                        <span>Services (9 Practices)</span>
+                        <span>{item.label}</span>
                         <ChevronDown
                           className={cn(
                             "h-5 w-5 text-[var(--gold-500)] transition-transform duration-150",
