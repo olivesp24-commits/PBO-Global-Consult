@@ -110,53 +110,17 @@ export default async function ServiceDetailPage({
         imagePosition="upper"
       />
 
-      {/* FTI `single-service` 2-Column Sidebar + Main Content Pattern */}
+      {/* Main Service Narrative */}
       <section className="bg-[var(--ivory-50)] pbo-section border-b border-[var(--border)]">
         <div className="pbo-container">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-            {/* Sticky Left Advisory Desk Callout Sidebar */}
-            <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-28 lg:self-start">
-              {/* Direct Partner Callout Card */}
-              <div className="rounded-[10px] border border-[var(--border-inverse)] bg-[var(--navy-900)] p-7 text-[var(--ivory-50)]">
-                <Eyebrow inverse>Confidential Advisory</Eyebrow>
-                <h3 className="type-h3 mt-2 text-[var(--ivory-50)]">
-                  Speak with our {service.title} Desk
-                </h3>
-                <p className="type-small mt-3 text-[var(--text-inverse-muted)]">
-                  Discuss your institutional objectives under strict bilateral
-                  NDA protection.
-                </p>
-                <div className="mt-6 space-y-3">
-                  <ButtonLink
-                    href={`/book-consultation?service=${service.slug}`}
-                    variant="primary"
-                    size="md"
-                    className="w-full"
-                    withArrow
-                  >
-                    Book Consultation
-                  </ButtonLink>
-                  <a
-                    href={SITE_CONFIG.whatsappUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-[44px] w-full items-center justify-center rounded-[8px] border border-[var(--border-inverse)] text-[13px] font-medium text-[var(--gold-400)] hover:border-[var(--gold-500)] transition-colors"
-                  >
-                    WhatsApp Desk ({SITE_CONFIG.whatsappNumber})
-                  </a>
-                </div>
-              </div>
-            </aside>
-
-            {/* Right Main Service Narrative */}
-            <div className="lg:col-span-8 space-y-12">
+          <div className="max-w-5xl mx-auto space-y-12">
               <Reveal>
                 <div className="relative aspect-[16/9] mx-auto rounded-[10px] border border-[var(--border)] bg-[var(--navy-900)] overflow-hidden">
                   <Image
                     src={service.heroImageSrc}
                     alt={service.title}
                     fill
-                    sizes="(max-width: 1024px) 100vw, 760px"
+                    sizes="(max-width: 1024px) 100vw, 1024px"
                     className="object-cover object-center"
                   />
                 </div>
@@ -274,7 +238,6 @@ export default async function ServiceDetailPage({
                   </div>
                 </div>
               </Reveal>
-            </div>
           </div>
         </div>
       </section>
