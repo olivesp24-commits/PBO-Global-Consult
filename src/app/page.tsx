@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ClientLogosSection } from "@/components/sections/ClientLogosSection";
 import HeroVideo from "@/components/sections/HeroVideo";
 import { ButtonLink } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Primitives";
@@ -263,6 +264,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Client Organisations Showcase */}
+      <ClientLogosSection background="surface" />
 
       {/* 5. Global Desks & Consultation Callout (Deloitte closing light split before Footer) */}
       <section className="bg-[var(--ivory-100)] pbo-section border-t border-[var(--border)]">

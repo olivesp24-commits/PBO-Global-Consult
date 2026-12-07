@@ -1,6 +1,7 @@
 import { Compass, ShieldCheck } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
+import { ClientLogosSection } from "@/components/sections/ClientLogosSection";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
 import { LeadershipSection } from "@/components/sections/LeadershipSection";
@@ -211,6 +212,9 @@ export default function AboutPage() {
 
       {/* FTI `.team_box.style_one` Leadership Section */}
       <LeadershipSection />
+
+      {/* Selected Client Portfolio */}
+      <ClientLogosSection background="surface" />
 
       {/* Downloadable Company Profile */}
       <section className="bg-[var(--ivory-100)] py-16 border-t border-[var(--border)]">

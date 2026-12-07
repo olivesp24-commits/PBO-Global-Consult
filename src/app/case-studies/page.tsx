@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CaseStudiesFilterGrid } from "@/components/sections/CaseStudiesFilterGrid";
+import { ClientLogosSection } from "@/components/sections/ClientLogosSection";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
 import { CASE_STUDIES } from "@/content/case-studies";
@@ -28,6 +29,8 @@ export default function CaseStudiesPage() {
           <CaseStudiesFilterGrid studies={CASE_STUDIES} />
         </div>
       </section>
+
+      <ClientLogosSection background="surface" />
 
       <CTABand />
     </>

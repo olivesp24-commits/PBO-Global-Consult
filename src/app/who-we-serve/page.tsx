@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ClientLogosSection } from "@/components/sections/ClientLogosSection";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
 import { ButtonLink } from "@/components/ui/Button";
@@ -152,6 +153,8 @@ export default function WhoWeServePage() {
           </div>
         </div>
       </section>
+
+      <ClientLogosSection background="surface" />
 
       <CTABand />
     </>

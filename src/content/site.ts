@@ -285,12 +285,12 @@ export const PARTNERS_AND_CERTIFICATIONS: PartnerOrCertification[] = [
     isPlaceholder: true,
   },
   {
-    id: "client-logo-placeholder-1",
-    name: "Verified Client Portfolio Logos",
+    id: "client-logo-portfolio",
+    name: "Client Organisations Advised",
     type: "client-logo",
     description:
-      "Approved client organisation logos will display once usage permission is supplied.",
-    isPlaceholder: true,
+      "Selected client portfolio including Azeta Consultant, Bucket & Brush Integrated Services Ltd, Prichio Technical, Lejel Real Estate, Beeza's Flavors & More, OJ Invictus Services, Astron Energies, Hunger Affaiz, and Fair Queen Collections.",
+    isPlaceholder: false,
   },
 ];
 
