@@ -199,60 +199,67 @@ export const SERVICES: ServiceItem[] = [
     slug: "technology-and-digital-innovation",
     title: "Technology & Digital Innovation",
     shortSummary:
-      "Pragmatic digital architecture, enterprise systems modernisation, and AI-ready capability roadmaps.",
+      "Turning Technology into Strategic Business Advantage. Modernising enterprise architecture, responsible AI adoption, data governance, and technology risk oversight.",
     overview:
-      "Technology investments often under-deliver when treated purely as IT upgrades rather than business transformations. We advise executive teams on enterprise architecture, core system modernisation, cloud and AI adoption, and digital product governance, ensuring every technology pound or dollar earns a strategic return.",
+      "PBO Global Consults provides Technology & Digital Innovation advisory to help organisations make informed technology decisions, modernise their digital capabilities, and align innovation with wider business objectives.",
     offerings: [
-      "Enterprise IT & digital transformation strategy",
-      "Core systems & ERP modernisation advisory and vendor selection",
-      "Applied AI & automation readiness assessments and governance",
-      "Digital product strategy, platform architecture, and API ecosystems",
-      "Cyber-resilience governance and technology risk alignment",
+      "Enterprise Technology Strategy & Digital Transformation",
+      "Enterprise Architecture & Systems Modernisation",
+      "ERP & Core Business Systems Advisory",
+      "Artificial Intelligence & Automation Strategy",
+      "Digital Platforms & Product Strategy",
+      "Data Strategy, Governance & Analytics Infrastructure",
+      "Cloud Strategy & Digital Infrastructure Advisory",
+      "Cybersecurity Governance & Technology Risk",
+      "Digital Innovation & Emerging Technology Advisory",
+      "Technology Investment & Vendor Advisory",
+      "Digital Customer Experience & Transformation",
+      "Technology Programme & Implementation Governance",
     ],
     problemsSolved: [
-      "Disconnected legacy systems creating data silos and manual reconciliation",
-      "Over-budget technology initiatives lacking measurable business outcomes",
-      "Uncertainty around where AI and automation create genuine ROI vs. hype",
-      "Slow digital customer experiences lagging behind nimble competitors",
+      "Legacy technology systems restricting scalability and business agility",
+      "Disconnected applications creating data silos and inefficient workflows",
+      "Uncertainty about where artificial intelligence and automation create genuine value",
+      "Inadequate cybersecurity governance, vendor alignment, and ROI visibility",
     ],
     benefits: [
-      "Vendor-neutral technology roadmaps anchored in commercial priorities",
-      "Faster, safer system modernisation with clear delivery governance",
-      "Enterprise readiness for scalable automation and data-driven workflows",
+      "Clearer technology direction and improved systems integration",
+      "More effective technology investment and responsible AI adoption",
+      "Stronger digital resilience, enhanced productivity, and sustainable transformation",
     ],
     process: [
       {
         phase: "01",
-        title: "Architecture & Maturity Review",
+        title: "Technology Architecture & Digital Maturity Assessment",
         description:
-          "Assess infrastructure, applications, data flows, cybersecurity posture, and IT spend.",
+          "Assess existing technology infrastructure, enterprise applications, data environments, cybersecurity posture, expenditure, and capabilities.",
       },
       {
         phase: "02",
-        title: "Target Digital Blueprint",
+        title: "Digital Strategy & Target Architecture",
         description:
-          "Define build-vs-buy choices, modular architecture, and prioritised use cases.",
+          "Define digital priorities, target architecture, build-versus-buy options, integration requirements, and AI and automation opportunities.",
       },
       {
         phase: "03",
-        title: "Delivery & Vendor Governance",
+        title: "Transformation Planning & Delivery Governance",
         description:
-          "Structure RFPs, stage-gate milestones, and cross-functional agile delivery pods.",
+          "Translate strategy into implementation plans, vendor evaluation criteria, programme milestones, and risk controls.",
       },
       {
         phase: "04",
-        title: "Adoption & Value Realisation",
+        title: "Adoption, Performance & Value Realisation",
         description:
-          "Drive workforce adoption, decommissioning of legacy debt, and benefit tracking.",
+          "Establish frameworks for workforce adoption, system performance monitoring, benefits tracking, and continuous improvement.",
       },
     ],
-    heroImageSrc: "/images/corporate/african-strategy-desk.jpg",
+    heroImageSrc: "/images/services/technology-digital-hero.jpg",
     relatedCaseStudySlugs: ["cross-border-fintech-onboarding-velocity"],
     relatedInsightSlugs: ["governed-ai-enterprise-playbook"],
     seo: {
       title: "Technology & Digital Innovation | PBO Global Consults",
       description:
-        "Digital transformation, enterprise systems modernisation, and practical AI governance for executive teams.",
+        "Turning technology into strategic business advantage across digital transformation, systems modernisation, AI governance, cloud infrastructure, and cybersecurity.",
     },
   },
   {

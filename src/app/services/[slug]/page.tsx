@@ -12,6 +12,7 @@ import { HeroImage } from "@/components/sections/HeroImage";
 import { MarketingBrandGrowthContent } from "@/components/sections/MarketingBrandGrowthContent";
 import { OrganisationalTransformationContent } from "@/components/sections/OrganisationalTransformationContent";
 import { SolarEnergyContent } from "@/components/sections/SolarEnergyContent";
+import { TechnologyDigitalContent } from "@/components/sections/TechnologyDigitalContent";
 import { ButtonLink } from "@/components/ui/Button";
 import { CaseStudyCard, InsightCard } from "@/components/ui/Cards";
 import { Eyebrow, SectionHeader } from "@/components/ui/Primitives";
@@ -118,6 +119,7 @@ export default async function ServiceDetailPage({
         imagePosition={
           service.slug === "business-strategy" ||
           service.slug === "marketing-and-brand-growth" ||
+          service.slug === "technology-and-digital-innovation" ||
           service.slug === "organisational-transformation" ||
           service.slug === "business-analytics" ||
           service.slug === "corporate-finance" ||
@@ -136,6 +138,11 @@ export default async function ServiceDetailPage({
         />
       ) : service.slug === "marketing-and-brand-growth" ? (
         <MarketingBrandGrowthContent />
+      ) : service.slug === "technology-and-digital-innovation" ? (
+        <TechnologyDigitalContent
+          relatedStudies={relatedStudies}
+          relatedInsights={relatedInsights}
+        />
       ) : service.slug === "organisational-transformation" ? (
         <OrganisationalTransformationContent
           relatedStudies={relatedStudies}
