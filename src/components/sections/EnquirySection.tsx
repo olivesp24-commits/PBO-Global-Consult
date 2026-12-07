@@ -16,6 +16,13 @@ import { SERVICE_INTEREST_OPTIONS } from "@/lib/validation";
 import { cn } from "@/lib/utils";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Primitives";
+import {
+  FacebookIcon,
+  InstagramIcon,
+  LinkedinIcon,
+  TiktokIcon,
+  XIcon,
+} from "@/components/ui/SocialIcons";
 
 interface SubmitResult {
   referenceId: string;
@@ -206,6 +213,60 @@ export function EnquirySection({
               >
                 Book a Consultation
               </ButtonLink>
+            </div>
+
+            <div className="rounded-[10px] border border-[var(--border)] bg-[var(--ivory-50)] p-6">
+              <Eyebrow>Official Social Channels</Eyebrow>
+              <p className="type-small mt-2 text-[var(--text-muted)]">
+                Follow PBO Global Consults insights and firm updates:
+              </p>
+              <div className="mt-4 flex flex-wrap items-center gap-2.5">
+                <a
+                  href={SITE_CONFIG.socials.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PBO Global Consults on LinkedIn"
+                  className="flex h-10 w-10 items-center justify-center rounded-[8px] border border-[var(--border)] bg-[var(--surface)] text-[var(--navy-900)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-700)]"
+                >
+                  <LinkedinIcon className="h-4 w-4" />
+                </a>
+                <a
+                  href={SITE_CONFIG.socials.tiktok}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PBO Global Consults on TikTok"
+                  className="flex h-10 w-10 items-center justify-center rounded-[8px] border border-[var(--border)] bg-[var(--surface)] text-[var(--navy-900)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-700)]"
+                >
+                  <TiktokIcon className="h-4 w-4" />
+                </a>
+                <a
+                  href={SITE_CONFIG.socials.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PBO Global Consults on Instagram"
+                  className="flex h-10 w-10 items-center justify-center rounded-[8px] border border-[var(--border)] bg-[var(--surface)] text-[var(--navy-900)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-700)]"
+                >
+                  <InstagramIcon className="h-4 w-4" />
+                </a>
+                <a
+                  href={SITE_CONFIG.socials.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PBO Global Consults on Facebook"
+                  className="flex h-10 w-10 items-center justify-center rounded-[8px] border border-[var(--border)] bg-[var(--surface)] text-[var(--navy-900)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-700)]"
+                >
+                  <FacebookIcon className="h-4 w-4" />
+                </a>
+                <a
+                  href={SITE_CONFIG.socials.x}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PBO Global Consults on X"
+                  className="flex h-10 w-10 items-center justify-center rounded-[8px] border border-[var(--border)] bg-[var(--surface)] text-[var(--navy-900)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-700)]"
+                >
+                  <XIcon className="h-4 w-4" />
+                </a>
+              </div>
             </div>
           </div>
 

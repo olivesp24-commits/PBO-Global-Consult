@@ -1,4 +1,10 @@
-import { InstagramIcon, LinkedinIcon } from "@/components/ui/SocialIcons";
+import {
+  FacebookIcon,
+  InstagramIcon,
+  LinkedinIcon,
+  TiktokIcon,
+  XIcon,
+} from "@/components/ui/SocialIcons";
 import Link from "next/link";
 import { SERVICES } from "@/content/services";
 import { OFFICE_LOCATIONS, SITE_CONFIG } from "@/content/site";
@@ -21,33 +27,51 @@ export function Footer() {
               {SITE_CONFIG.positioning} {SITE_CONFIG.promise}
             </p>
 
-            <div className="mt-8 flex items-center gap-3">
+            <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href={SITE_CONFIG.socials.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="PBO Global Consults on LinkedIn"
-                className="flex h-11 w-11 items-center justify-center border border-[var(--border-inverse)] text-[var(--ivory-50)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-400)]"
+                className="flex h-11 w-11 items-center justify-center rounded-[8px] border border-[var(--border-inverse)] text-[var(--ivory-50)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-400)]"
               >
                 <LinkedinIcon className="h-4 w-4" />
+              </a>
+              <a
+                href={SITE_CONFIG.socials.tiktok}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="PBO Global Consults on TikTok"
+                className="flex h-11 w-11 items-center justify-center rounded-[8px] border border-[var(--border-inverse)] text-[var(--ivory-50)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-400)]"
+              >
+                <TiktokIcon className="h-4 w-4" />
               </a>
               <a
                 href={SITE_CONFIG.socials.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="PBO Global Consults on Instagram"
-                className="flex h-11 w-11 items-center justify-center border border-[var(--border-inverse)] text-[var(--ivory-50)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-400)]"
+                className="flex h-11 w-11 items-center justify-center rounded-[8px] border border-[var(--border-inverse)] text-[var(--ivory-50)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-400)]"
               >
                 <InstagramIcon className="h-4 w-4" />
+              </a>
+              <a
+                href={SITE_CONFIG.socials.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="PBO Global Consults on Facebook"
+                className="flex h-11 w-11 items-center justify-center rounded-[8px] border border-[var(--border-inverse)] text-[var(--ivory-50)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-400)]"
+              >
+                <FacebookIcon className="h-4 w-4" />
               </a>
               <a
                 href={SITE_CONFIG.socials.x}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="PBO Global Consults on X"
-                className="flex h-11 w-11 items-center justify-center border border-[var(--border-inverse)] font-mono text-[13px] font-semibold text-[var(--ivory-50)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-400)]"
+                className="flex h-11 w-11 items-center justify-center rounded-[8px] border border-[var(--border-inverse)] text-[var(--ivory-50)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-400)]"
               >
-                X
+                <XIcon className="h-4 w-4" />
               </a>
             </div>
           </div>

@@ -26,7 +26,13 @@ export default function HomePage() {
     logo: `${SITE_CONFIG.url}/images/pbo-logo.png`,
     description: SITE_CONFIG.positioning,
     email: SITE_CONFIG.email,
-    sameAs: [SITE_CONFIG.socials.linkedin, SITE_CONFIG.socials.instagram],
+    sameAs: [
+      SITE_CONFIG.socials.linkedin,
+      SITE_CONFIG.socials.tiktok,
+      SITE_CONFIG.socials.instagram,
+      SITE_CONFIG.socials.facebook,
+      SITE_CONFIG.socials.x,
+    ],
   };
 
   const leadInsight = INSIGHTS[0];
