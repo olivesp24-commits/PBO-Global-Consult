@@ -69,7 +69,7 @@ export function CaseStudiesFilterGrid({
             onChange={(e) => setServiceFilter(e.target.value)}
             className="w-full min-h-[48px] rounded-[2px] border border-[var(--border)] bg-[var(--ivory-50)] px-4 text-[15px] text-[var(--ink-900)]"
           >
-            <option value="all">All Nine Practices</option>
+            <option value="all">All Ten Practices</option>
             {SERVICES.map((srv) => (
               <option key={srv.slug} value={srv.slug}>
                 {srv.title}

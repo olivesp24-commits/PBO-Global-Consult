@@ -7,7 +7,8 @@ export type ServiceSlug =
   | "business-analytics"
   | "corporate-finance"
   | "mergers-and-acquisitions"
-  | "sustainability-and-esg";
+  | "sustainability-and-esg"
+  | "solar-energy";
 
 export interface SeoMeta {
   title: string;

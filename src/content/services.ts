@@ -560,6 +560,72 @@ export const SERVICES: ServiceItem[] = [
         "ESG strategy, regulatory reporting readiness, and sustainable capital advisory across Africa, MENA, and Europe.",
     },
   },
+  {
+    numeral: "10",
+    slug: "solar-energy",
+    title: "Solar Energy",
+    shortSummary:
+      "Powering Progress. Advancing Energy Independence. Building a Sustainable Future. We help businesses, institutions and property owners navigate the transition to reliable, cost-effective and sustainable energy through strategic solar energy solutions.",
+    overview:
+      "PBO Global Consults approaches solar energy through strategic planning, technical coordination, commercial evaluation and sustainable energy development to establish reliable energy systems that support long-term operational and commercial objectives.",
+    offerings: [
+      "Solar Energy Advisory & Strategy",
+      "Solar Power System Development",
+      "Commercial & Industrial Solar Solutions",
+      "Solar Energy Project Development",
+      "Energy Audits & Consumption Assessment",
+      "Solar Financing & Investment Structuring",
+      "Battery Storage & Energy Management",
+      "Hybrid Energy Solutions",
+      "Renewable Energy Infrastructure Advisory",
+      "Energy Performance & Sustainability Advisory",
+    ],
+    problemsSolved: [
+      "High electricity expenditure and increasing energy costs",
+      "Unreliable grid supply and frequent power interruptions",
+      "Excessive dependence on diesel and petrol generators",
+      "Challenges integrating renewable energy into existing infrastructure",
+    ],
+    benefits: [
+      "Improved energy reliability and stronger operational continuity",
+      "Reduced energy expenditure and greater energy independence",
+      "Smarter energy investments backed by commercial feasibility analysis",
+    ],
+    process: [
+      {
+        phase: "01",
+        title: "Energy Assessment & Opportunity Identification",
+        description:
+          "Evaluate electricity supply arrangements, energy consumption, operational requirements, and infrastructure conditions.",
+      },
+      {
+        phase: "02",
+        title: "Feasibility & Solution Development",
+        description:
+          "Assess suitable solar technologies, system configurations, battery storage requirements, project costs, and commercial viability.",
+      },
+      {
+        phase: "03",
+        title: "Investment Structuring & Project Coordination",
+        description:
+          "Support project planning, financing assessments, procurement considerations, implementation coordination, and stakeholder engagement.",
+      },
+      {
+        phase: "04",
+        title: "Implementation & Performance Oversight",
+        description:
+          "Support implementation coordination, performance monitoring frameworks, and operational evaluation for long-term value.",
+      },
+    ],
+    heroImageSrc: "/images/services/solar-energy-hero.jpg",
+    relatedCaseStudySlugs: [],
+    relatedInsightSlugs: ["esg-capital-access-emerging-markets"],
+    seo: {
+      title: "Solar Energy Advisory | PBO Global Consults",
+      description:
+        "Powering progress, advancing energy independence, and structuring commercially viable solar energy and battery storage projects.",
+    },
+  },
 ];
 
 export function getServiceBySlug(slug: string): ServiceItem | undefined {

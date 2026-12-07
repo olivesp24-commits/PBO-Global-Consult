@@ -218,7 +218,7 @@ export default function AboutPage() {
           <Reveal>
             <DownloadCard
               title={SITE_CONFIG.companyProfile.title}
-              description="Access an overview of our nine advisory practices, seven client sectors, and cross-border governance approach across Abuja, Dubai, and London."
+              description="Access an overview of our ten advisory practices, seven client sectors, and cross-border governance approach across Abuja, Dubai, and London."
               fileLabel="Download Company Profile"
               href={`/downloads/${SITE_CONFIG.companyProfile.fileName}`}
               isPlaceholder={SITE_CONFIG.companyProfile.isPlaceholder}

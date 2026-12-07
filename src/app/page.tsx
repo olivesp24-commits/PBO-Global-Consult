@@ -66,7 +66,7 @@ export default function HomePage() {
                   },
                   {
                     label: "What We Do",
-                    sub: "Nine integrated advisory practices",
+                    sub: "Ten integrated advisory practices",
                     href: "/services",
                   },
                   {

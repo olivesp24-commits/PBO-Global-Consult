@@ -307,7 +307,7 @@ export function BusinessStrategyContent({
               align="split"
               action={
                 <ButtonLink href="/services" variant="link" withArrow>
-                  All nine practices
+                  All ten practices
                 </ButtonLink>
               }
             />

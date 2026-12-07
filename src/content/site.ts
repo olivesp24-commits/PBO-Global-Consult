@@ -341,6 +341,11 @@ export const ROUTING_RULES: RoutingRule[] = [
     recipientEmails: ["info@pboglobalconsults.com"],
   },
   {
+    serviceArea: "solar-energy",
+    practiceDesk: "Solar Energy Desk",
+    recipientEmails: ["info@pboglobalconsults.com"],
+  },
+  {
     serviceArea: "other",
     practiceDesk: "Executive Advisory Desk",
     recipientEmails: ["info@pboglobalconsults.com"],

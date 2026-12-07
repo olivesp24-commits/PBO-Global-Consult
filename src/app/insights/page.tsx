@@ -17,7 +17,7 @@ export default function InsightsPage() {
         breadcrumbs={[{ label: "Insights & Publications" }]}
         eyebrow="Research & Perspectives"
         title="Executive thinking on strategy, capital, and institutional resilience."
-        description="Articles, industry reports, market analyses, white papers, and quarterly outlooks prepared across our nine advisory practices."
+        description="Articles, industry reports, market analyses, white papers, and quarterly outlooks prepared across our ten advisory practices."
         imageSrc="/images/insights-hero.jpg"
         imageAlt="Executive research library and briefing room with bound reports"
       />

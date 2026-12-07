@@ -6,6 +6,7 @@ import { BusinessStrategyContent } from "@/components/sections/BusinessStrategyC
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
 import { MarketingBrandGrowthContent } from "@/components/sections/MarketingBrandGrowthContent";
+import { SolarEnergyContent } from "@/components/sections/SolarEnergyContent";
 import { ButtonLink } from "@/components/ui/Button";
 import { CaseStudyCard, InsightCard } from "@/components/ui/Cards";
 import { Eyebrow, SectionHeader } from "@/components/ui/Primitives";
@@ -111,7 +112,8 @@ export default async function ServiceDetailPage({
         imageAlt={`${service.title} advisory practice`}
         imagePosition={
           service.slug === "business-strategy" ||
-          service.slug === "marketing-and-brand-growth"
+          service.slug === "marketing-and-brand-growth" ||
+          service.slug === "solar-energy"
             ? "center"
             : "upper"
         }
@@ -124,6 +126,11 @@ export default async function ServiceDetailPage({
         />
       ) : service.slug === "marketing-and-brand-growth" ? (
         <MarketingBrandGrowthContent />
+      ) : service.slug === "solar-energy" ? (
+        <SolarEnergyContent
+          relatedStudies={relatedStudies}
+          relatedInsights={relatedInsights}
+        />
       ) : (
         <>
           {/* Main Service Narrative */}
@@ -268,7 +275,7 @@ export default async function ServiceDetailPage({
               align="split"
               action={
                 <ButtonLink href="/services" variant="link" withArrow>
-                  All nine practices
+                  All ten practices
                 </ButtonLink>
               }
             />
@@ -291,12 +298,14 @@ export default async function ServiceDetailPage({
         </>
       )}
 
-      <CTABand
-        title={`Discuss ${service.title} with a Senior Partner.`}
-        primaryLabel={`Request ${service.title} Consultation`}
-        primaryHref={`/book-consultation?service=${service.slug}`}
-        secondaryHref={`/contact?service=${service.slug}#enquiry-form`}
-      />
+      {service.slug !== "solar-energy" ? (
+        <CTABand
+          title={`Discuss ${service.title} with a Senior Partner.`}
+          primaryLabel={`Request ${service.title} Consultation`}
+          primaryHref={`/book-consultation?service=${service.slug}`}
+          secondaryHref={`/contact?service=${service.slug}#enquiry-form`}
+        />
+      ) : null}
     </>
   );
 }

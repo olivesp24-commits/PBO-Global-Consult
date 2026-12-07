@@ -12,7 +12,7 @@ export default function NotFound() {
           </h1>
           <p className="type-body mt-4 text-[var(--text-inverse-muted)]">
             The page may have moved or its URL may have changed. Return to our
-            homepage or explore our nine advisory practices.
+            homepage or explore our ten advisory practices.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <ButtonLink href="/" variant="primary" size="md">

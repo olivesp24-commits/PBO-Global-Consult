@@ -11,7 +11,7 @@ import { SITE_CONFIG } from "@/content/site";
 export const metadata: Metadata = {
   title: "Advisory Services | PBO Global Consults",
   description:
-    "Explore PBO Global Consults' nine core advisory practices: Business Strategy, Marketing & Brand Growth, Operations, Technology & Digital Innovation, Organisational Transformation, Business Analytics, Corporate Finance, M&A, and Sustainability & ESG.",
+    "Explore PBO Global Consults' ten core advisory practices: Business Strategy, Marketing & Brand Growth, Operations, Technology & Digital Innovation, Organisational Transformation, Business Analytics, Corporate Finance, M&A, Sustainability & ESG, and Solar Energy.",
 };
 
 const WORK_PROCESS = [
@@ -68,7 +68,7 @@ export default function ServicesPage() {
       <HeroImage
         breadcrumbs={[{ label: "Services" }]}
         eyebrow="Advisory Capabilities"
-        title="Nine integrated practices designed to simplify complexity."
+        title="Ten integrated practices designed to simplify complexity."
         description="From boardroom strategy and corporate finance to digital architecture, M&A execution, and ESG governance, our practices translate ambiguity into measurable enterprise value."
         imageSrc="/images/corporate/african-corporate-executive.jpg"
         imageAlt="PBO Global Consults advisory practice lead"
@@ -148,7 +148,7 @@ export default function ServicesPage() {
           <Reveal delay={0.1} className="mt-14">
             <DownloadCard
               title={SITE_CONFIG.companyProfile.title}
-              description="Download an overview of all nine PBO Global Consults service lines and cross-border advisory corridors."
+              description="Download an overview of all ten PBO Global Consults service lines and cross-border advisory corridors."
               fileLabel="Download Service Overview"
               href={`/downloads/${SITE_CONFIG.companyProfile.fileName}`}
               isPlaceholder={SITE_CONFIG.companyProfile.isPlaceholder}
