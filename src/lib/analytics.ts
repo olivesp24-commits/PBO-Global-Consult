@@ -7,6 +7,7 @@ export type AnalyticsEventName =
   | "consultation_booked"
   | "brochure_downloaded"
   | "outbound_social_clicked"
+  | "whatsapp_clicked"
   | "hero_video_played";
 
 declare global {

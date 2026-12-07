@@ -3,6 +3,7 @@ import {
   InstagramIcon,
   LinkedinIcon,
   TiktokIcon,
+  WhatsappIcon,
   XIcon,
 } from "@/components/ui/SocialIcons";
 import Link from "next/link";
@@ -72,6 +73,15 @@ export function Footer() {
                 className="flex h-11 w-11 items-center justify-center rounded-[8px] border border-[var(--border-inverse)] text-[var(--ivory-50)] transition-colors hover:border-[var(--gold-500)] hover:text-[var(--gold-400)]"
               >
                 <XIcon className="h-4 w-4" />
+              </a>
+              <a
+                href={SITE_CONFIG.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat with PBO Global Consults on WhatsApp"
+                className="flex h-11 w-11 items-center justify-center rounded-[8px] border border-[var(--border-inverse)] text-[#25D366] transition-colors hover:border-[#25D366] hover:bg-[#25D366]/10"
+              >
+                <WhatsappIcon className="h-4 w-4" />
               </a>
             </div>
           </div>
@@ -182,6 +192,20 @@ export function Footer() {
                 </li>
               ))}
             </ul>
+            <div className="mt-6 border-t border-[var(--border-inverse)] pt-5">
+              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--gold-400)]">
+                Direct WhatsApp Advisory Desk
+              </p>
+              <a
+                href={SITE_CONFIG.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 inline-flex items-center gap-2 text-[14px] font-medium text-[var(--ivory-50)] hover:text-[#25D366] transition-colors"
+              >
+                <WhatsappIcon className="h-4 w-4 text-[#25D366]" />
+                <span>{SITE_CONFIG.whatsappNumber}</span>
+              </a>
+            </div>
           </div>
         </div>
 

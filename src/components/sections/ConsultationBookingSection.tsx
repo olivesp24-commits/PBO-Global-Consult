@@ -17,6 +17,7 @@ import { SERVICE_INTEREST_OPTIONS } from "@/lib/validation";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Primitives";
+import { WhatsappIcon } from "@/components/ui/SocialIcons";
 
 interface SubmitResult {
   referenceId: string;
@@ -263,6 +264,42 @@ export function ConsultationBookingSection({
               >
                 <span>Open Live Scheduling Portal</span>
                 <ExternalLink className="h-4 w-4 stroke-[1.5]" aria-hidden="true" />
+              </a>
+            </div>
+
+            <div className="rounded-[10px] border border-[var(--border)] bg-[var(--ivory-50)] p-6">
+              <div className="flex items-center gap-2.5">
+                <WhatsappIcon className="h-5 w-5 text-[#128C7E] shrink-0" />
+                <Eyebrow>Priority WhatsApp Scheduling</Eyebrow>
+              </div>
+              <p className="type-small mt-2.5 text-[var(--text-muted)]">
+                Need immediate coordination with a partner desk? Open a prefilled
+                WhatsApp scheduling message directly.
+              </p>
+              <a
+                href={`https://wa.me/${SITE_CONFIG.whatsappNumber.replace(/[^\d]/g, "")}?text=${encodeURIComponent(
+                  `Hello PBO Global Consults, I would like to book a ${
+                    SESSION_FORMATS.find((f) => f.id === sessionFormat)?.title ??
+                    "Strategic Consultation"
+                  }${
+                    areasOfInterest.length > 0
+                      ? ` regarding ${areasOfInterest
+                          .map((s) => s.replace(/-/g, " "))
+                          .join(", ")}`
+                      : ""
+                  }.`
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  trackEvent("whatsapp_clicked", {
+                    location: "book_consultation",
+                  })
+                }
+                className="mt-4 inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-[10px] bg-[#25D366] px-4 text-[14px] font-semibold text-[#052E16] transition-opacity hover:opacity-95"
+              >
+                <WhatsappIcon className="h-4 w-4" />
+                <span>Book via WhatsApp ({SITE_CONFIG.whatsappNumber})</span>
               </a>
             </div>
           </div>

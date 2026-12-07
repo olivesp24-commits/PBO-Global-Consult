@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { SITE_CONFIG } from "@/content/site";
 import "./globals.css";
 
@@ -113,6 +114,7 @@ export default function RootLayout({
         </main>
 
         <Footer />
+        <WhatsAppButton />
         <CookieBanner />
       </body>
     </html>
