@@ -192,7 +192,7 @@ export const SERVICES: ServiceItem[] = [
           "Establish monitoring mechanisms, operational scorecards, reporting routines, and continuous review processes.",
       },
     ],
-    heroImageSrc: "/images/services/operations-management-hero.jpg",
+    heroImageSrc: "/images/services/operations-management-analytics.jpg",
     relatedCaseStudySlugs: ["enterprise-logistics-overhaul-27-percent-waste-reduction"],
     relatedInsightSlugs: ["supply-chain-resilience-corridor-report"],
     seo: {

@@ -120,7 +120,6 @@ export default async function ServiceDetailPage({
         imagePosition={
           service.slug === "business-strategy" ||
           service.slug === "marketing-and-brand-growth" ||
-          service.slug === "operations-management" ||
           service.slug === "technology-and-digital-innovation" ||
           service.slug === "organisational-transformation" ||
           service.slug === "business-analytics" ||

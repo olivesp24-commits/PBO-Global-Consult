@@ -175,9 +175,9 @@ export const OPERATIONS_MANAGEMENT_CONTENT = {
     headline: "A Four-Stage Framework for Operational Excellence.",
     intro:
       "Our approach combines operational assessment, process redesign, implementation support, and performance monitoring to create lasting improvements.",
-    imageSrc: "/images/services/operations-management-analytics.jpg",
+    imageSrc: "/images/services/operations-management-hero.jpg",
     imageAlt:
-      "Operations advisor presenting operational performance and resource KPI dashboards",
+      "Executive operations dashboard showing order management, working capital, and productivity KPIs",
     phases: [
       {
         phase: "01",
