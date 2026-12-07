@@ -2,6 +2,7 @@ import { CheckCircle2 } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import { BusinessAnalyticsContent } from "@/components/sections/BusinessAnalyticsContent";
 import { BusinessRegistrationContent } from "@/components/sections/BusinessRegistrationContent";
 import { BusinessStrategyContent } from "@/components/sections/BusinessStrategyContent";
 import { CommercialRealEstateContent } from "@/components/sections/CommercialRealEstateContent";
@@ -116,6 +117,7 @@ export default async function ServiceDetailPage({
         imagePosition={
           service.slug === "business-strategy" ||
           service.slug === "marketing-and-brand-growth" ||
+          service.slug === "business-analytics" ||
           service.slug === "corporate-finance" ||
           service.slug === "business-registration-and-corporate-affairs" ||
           service.slug === "commercial-real-estate-and-capital" ||
@@ -132,6 +134,11 @@ export default async function ServiceDetailPage({
         />
       ) : service.slug === "marketing-and-brand-growth" ? (
         <MarketingBrandGrowthContent />
+      ) : service.slug === "business-analytics" ? (
+        <BusinessAnalyticsContent
+          relatedStudies={relatedStudies}
+          relatedInsights={relatedInsights}
+        />
       ) : service.slug === "corporate-finance" ? (
         <CorporateFinanceContent
           relatedStudies={relatedStudies}

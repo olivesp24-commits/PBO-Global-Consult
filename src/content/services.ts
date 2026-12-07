@@ -321,60 +321,67 @@ export const SERVICES: ServiceItem[] = [
     slug: "business-analytics",
     title: "Business Analytics",
     shortSummary:
-      "Executive decision intelligence, commercial forecasting, and enterprise data governance.",
+      "From Business Data to Decision Intelligence. Combining business intelligence, financial and commercial analysis, predictive modelling, and data governance.",
     overview:
-      "High-velocity organisations out-decide competitors before they out-spend them. Our Business Analytics practice transforms fragmented operational and financial records into trusted executive intelligence, combining commercial modelling, predictive analytics, and board-ready KPI architecture.",
+      "PBO Global Consults helps leadership teams move beyond historical reporting towards forward-looking decision intelligence, enabling them to understand business performance, anticipate potential outcomes, allocate resources effectively and identify opportunities for improvement.",
     offerings: [
-      "Executive KPI architecture and board decision dashboards",
-      "Customer profitability, churn, and pricing elasticity modelling",
-      "Demand forecasting and scenario simulation models",
-      "Enterprise data governance, lineage, and single-source-of-truth design",
-      "Analytics team capability building and operating model setup",
+      "Business Intelligence & Executive Reporting",
+      "Data Analytics & Business Insights",
+      "Financial & Commercial Analytics",
+      "Predictive Analytics & Business Forecasting",
+      "Performance Measurement & KPI Development",
+      "Strategic Planning & Scenario Modelling",
+      "Customer & Market Analytics",
+      "Operational Performance Analytics",
+      "Enterprise Data Governance & Management",
+      "Data Visualisation & Management Dashboards",
+      "Risk Analytics & Business Intelligence",
+      "Analytics Strategy & Capability Development",
     ],
     problemsSolved: [
-      "Conflicting numbers across finance, operations, and commercial reports",
-      "Slow monthly reporting cycles delaying corrective management action",
-      "Under-monetised transaction and customer datasets",
-      "Strategic bets made on intuition rather than segmented unit economics",
+      "Conflicting financial, commercial and operational reports",
+      "Limited visibility into revenue, profitability, and slow reporting cycles",
+      "Inadequate forecasting, scenario evaluation, and customer profitability insight",
+      "Disconnected data sources, inconsistent KPIs, and limited data governance",
     ],
     benefits: [
-      "Single, trusted executive view of revenue, margin, and operational risk",
-      "Earlier detection of commercial shifts and working-capital pressure",
-      "Decision-making discipline embedded across management tiers",
+      "Improved executive decision-making with reliable, timely business intelligence",
+      "Greater financial visibility, accurate forecasting, and operational efficiency",
+      "Stronger performance accountability and a disciplined data-driven culture",
     ],
     process: [
       {
         phase: "01",
-        title: "Decision-Back Diagnostic",
+        title: "Business & Data Assessment",
         description:
-          "Identify the highest-value recurring decisions and audit underlying data quality.",
+          "Examine strategic objectives, critical business decisions, existing data sources, reporting processes and analytical capabilities.",
       },
       {
         phase: "02",
-        title: "Semantic & Metric Layer",
+        title: "Analytics Strategy & Framework Design",
         description:
-          "Standardise KPI definitions across finance, commercial, and operational teams.",
+          "Define KPI architecture, metric standardisation, data governance, executive reporting and forecasting framework requirements.",
       },
       {
         phase: "03",
-        title: "Model & Dashboard Build",
+        title: "Analytical Development & Intelligence Deployment",
         description:
-          "Deploy forecasting models and role-specific executive intelligence views.",
+          "Build and deploy predictive models, scenario analyses, commercial analytics, executive dashboards and visual insights.",
       },
       {
         phase: "04",
-        title: "Decision Cadence Integration",
+        title: "Performance Integration & Continuous Improvement",
         description:
-          "Anchor weekly and monthly leadership reviews directly to live analytical outputs.",
+          "Integrate analytical insights into leadership decision routines, KPI reviews, data quality monitoring and capability growth.",
       },
     ],
-    heroImageSrc: "/images/office-london.jpg",
+    heroImageSrc: "/images/services/business-analytics-hero.jpg",
     relatedCaseStudySlugs: ["cross-border-fintech-onboarding-velocity"],
     relatedInsightSlugs: ["governed-ai-enterprise-playbook"],
     seo: {
       title: "Business Analytics & Decision Intelligence | PBO Global Consults",
       description:
-        "Executive KPI architecture, commercial modelling, and enterprise data governance for faster, evidence-led decisions.",
+        "From business data to decision intelligence through executive BI, predictive forecasting, KPI architecture, and enterprise data governance.",
     },
   },
   {
