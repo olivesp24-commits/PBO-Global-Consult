@@ -58,7 +58,7 @@ export const SEGMENTS: AudienceSegment[] = [
       "organisational-transformation",
       "corporate-finance",
       "business-strategy",
-      "mergers-and-acquisitions",
+      "business-registration-and-corporate-affairs",
     ],
     ctaLabel: "Explore Governance Advisory",
   },
@@ -75,7 +75,7 @@ export const SEGMENTS: AudienceSegment[] = [
     valueWeBring:
       "Bridging London, Dubai, and Abuja, we provide private equity funds, DFIs, and institutional investors with sharp commercial due diligence and hands-on portfolio transformation.",
     relatedServiceSlugs: [
-      "mergers-and-acquisitions",
+      "business-registration-and-corporate-affairs",
       "corporate-finance",
       "business-analytics",
       "commercial-real-estate-and-capital",
@@ -117,7 +117,7 @@ export const SEGMENTS: AudienceSegment[] = [
     relatedServiceSlugs: [
       "business-strategy",
       "operations-management",
-      "mergers-and-acquisitions",
+      "business-registration-and-corporate-affairs",
       "marketing-and-brand-growth",
     ],
     ctaLabel: "Align Regional Execution",

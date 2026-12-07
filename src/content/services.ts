@@ -440,63 +440,63 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     numeral: "08",
-    slug: "mergers-and-acquisitions",
-    title: "Mergers & Acquisitions",
+    slug: "business-registration-and-corporate-affairs",
+    title: "Business Registration & Corporate Affairs Services",
     shortSummary:
-      "End-to-end transaction strategy, commercial due diligence, valuation discipline, and post-merger integration.",
+      "From Business Formation to Corporate Compliance. Establishing Businesses. Building Credibility. Supporting Growth.",
     overview:
-      "Transactions create or destroy enterprise value long before signing and in the first 100 days after close. PBO Global Consults supports corporate acquirers, private investors, and divesting owners across the full M&A lifecycle with disciplined commercial diligence, synergy quantification, and integration execution.",
+      "We help entrepreneurs, investors, business owners and institutions establish, register and maintain their business entities in Nigeria through professional Corporate Affairs Commission (CAC) registration and corporate secretarial support.",
     offerings: [
-      "M&A growth thesis and target screening across priority corridors",
-      "Commercial, operational, and strategic due diligence",
-      "Synergy valuation and Day-1 readiness planning",
-      "Post-Merger Integration (PMI) management office and 100-day execution",
-      "Carve-out, divestiture separation, and exit-readiness preparation",
+      "Business Formation & CAC Registration (Ltd, Plc, Gte, Business Name, Incorporated Trustees, LLP, LP)",
+      "Post-Incorporation & Company Secretarial Services (Directors, Shares, Amendments, Charges, PSC)",
+      "Business Name Post-Registration Services & Annual Returns",
+      "Incorporated Trustees & Non-Profit Corporate Services",
+      "Corporate Records, CAC Status Verification, CTCs & Compliance Health Checks",
     ],
     problemsSolved: [
-      "Overstated revenue or cost synergies that fail to materialise post-close",
-      "Blind spots in target market dynamics, customer concentration, or operations",
-      "Value leakage from slow, uncoordinated Day-1 and 100-day integration",
-      "Incomplete carve-out separation plans delaying deal closure",
+      "Difficulty choosing the appropriate business structure",
+      "Rejected or queried CAC registration applications",
+      "Outstanding annual returns, PSC filings, and incomplete statutory records",
+      "Incomplete corporate records affecting banking, contracting and investment processes",
     ],
     benefits: [
-      "Rigorous, unbiased commercial conviction ahead of binding bids",
-      "Protected Day-1 business continuity for customers, talent, and systems",
-      "Tracked synergy capture anchored to clear P&L accountability",
+      "A recognised legal business identity established through the CAC process",
+      "Accurate corporate records, ownership particulars and statutory compliance",
+      "Stronger corporate credibility and transaction readiness across every stage of growth",
     ],
     process: [
       {
         phase: "01",
-        title: "Thesis & Target Origination",
+        title: "Consultation & Structure Assessment",
         description:
-          "Align acquisition criteria with corporate strategy and screen actionable targets.",
+          "Understand business objectives, ownership arrangements, preliminary name availability and applicable CAC requirements.",
       },
       {
         phase: "02",
-        title: "Commercial & Operational Diligence",
+        title: "Documentation & Application Preparation",
         description:
-          "Validate market growth, competitive moat, operational risks, and synergy upside.",
+          "Coordinate name reservation, review director, shareholder or trustee details, and prepare constitutional documents.",
       },
       {
         phase: "03",
-        title: "Day-1 & Integration Blueprint",
+        title: "CAC Filing & Registration Coordination",
         description:
-          "Design governance, legal/IT readiness, retention plans, and 100-day milestones.",
+          "Submit applications via the CAC registration platform, monitor status, resolve queries and collect approved documents.",
       },
       {
         phase: "04",
-        title: "PMI Execution & Synergy Tracking",
+        title: "Post-Registration & Corporate Documentation",
         description:
-          "Drive integration workstreams and verify realised EBITDA and growth impact.",
+          "Organise statutory corporate records, coordinate post-incorporation filings and identify ongoing compliance obligations.",
       },
     ],
-    heroImageSrc: "/images/corporate/african-executives-deals.jpg",
-    relatedCaseStudySlugs: ["debt-covenant-restructuring-commercial-liquidity"],
-    relatedInsightSlugs: ["cross-border-corridor-strategy-2026"],
+    heroImageSrc: "/images/services/business-registration-hero.jpg",
+    relatedCaseStudySlugs: [],
+    relatedInsightSlugs: [],
     seo: {
-      title: "Mergers & Acquisitions Advisory | PBO Global Consults",
+      title: "Business Registration & Corporate Affairs Services | PBO Global Consults",
       description:
-        "Commercial due diligence, transaction strategy, and 100-day post-merger integration for corporate and institutional buyers.",
+        "CAC business registration, company incorporation, post-incorporation filings, annual returns, and corporate compliance support in Nigeria.",
     },
   },
   {

@@ -331,8 +331,8 @@ export const ROUTING_RULES: RoutingRule[] = [
     recipientEmails: ["info@pboglobalconsults.com"],
   },
   {
-    serviceArea: "mergers-and-acquisitions",
-    practiceDesk: "M&A and Transactions Desk",
+    serviceArea: "business-registration-and-corporate-affairs",
+    practiceDesk: "Business Registration & Corporate Affairs Desk",
     recipientEmails: ["info@pboglobalconsults.com"],
   },
   {

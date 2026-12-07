@@ -2,6 +2,7 @@ import { CheckCircle2 } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import { BusinessRegistrationContent } from "@/components/sections/BusinessRegistrationContent";
 import { BusinessStrategyContent } from "@/components/sections/BusinessStrategyContent";
 import { CommercialRealEstateContent } from "@/components/sections/CommercialRealEstateContent";
 import { CTABand } from "@/components/sections/CTABand";
@@ -114,6 +115,7 @@ export default async function ServiceDetailPage({
         imagePosition={
           service.slug === "business-strategy" ||
           service.slug === "marketing-and-brand-growth" ||
+          service.slug === "business-registration-and-corporate-affairs" ||
           service.slug === "commercial-real-estate-and-capital" ||
           service.slug === "solar-energy"
             ? "center"
@@ -128,6 +130,8 @@ export default async function ServiceDetailPage({
         />
       ) : service.slug === "marketing-and-brand-growth" ? (
         <MarketingBrandGrowthContent />
+      ) : service.slug === "business-registration-and-corporate-affairs" ? (
+        <BusinessRegistrationContent />
       ) : service.slug === "commercial-real-estate-and-capital" ? (
         <CommercialRealEstateContent />
       ) : service.slug === "solar-energy" ? (
@@ -302,7 +306,8 @@ export default async function ServiceDetailPage({
         </>
       )}
 
-      {service.slug !== "solar-energy" ? (
+      {service.slug !== "solar-energy" &&
+      service.slug !== "business-registration-and-corporate-affairs" ? (
         <CTABand
           title={`Discuss ${service.title} with a Senior Partner.`}
           primaryLabel={`Request ${service.title} Consultation`}

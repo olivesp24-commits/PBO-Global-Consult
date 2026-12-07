@@ -6,7 +6,7 @@ export type ServiceSlug =
   | "organisational-transformation"
   | "business-analytics"
   | "corporate-finance"
-  | "mergers-and-acquisitions"
+  | "business-registration-and-corporate-affairs"
   | "commercial-real-estate-and-capital"
   | "solar-energy";
 
