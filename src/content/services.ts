@@ -260,60 +260,67 @@ export const SERVICES: ServiceItem[] = [
     slug: "organisational-transformation",
     title: "Organisational Transformation",
     shortSummary:
-      "Governance restructuring, leadership alignment, culture change, and institutional turnaround execution.",
+      "Building Organisations That Are Ready for What Comes Next. Strengthening structures, leadership alignment, governance, culture, and long-term resilience.",
     overview:
-      "Major strategic shifts fail when organisational structure, decision rights, and leadership culture remain anchored to the past. We guide boards, family-owned enterprises, and public institutions through complex restructurings, post-merger integrations, and leadership transitions with clarity and human precision.",
+      "PBO Global Consults partners with business owners, boards, executives and institutional leaders to design and implement transformation initiatives that improve organisational effectiveness and strengthen long-term resilience.",
     offerings: [
-      "Organisation design, span-of-control, and decision-rights governance",
-      "Executive leadership alignment and C-suite operating cadence",
-      "Enterprise change management and culture transformation",
-      "Family-business institutionalisation and succession governance",
-      "Transformation Management Office (TMO) design and execution tracking",
+      "Organisational Design & Restructuring",
+      "Corporate Governance & Institutional Frameworks",
+      "Leadership Alignment & Executive Effectiveness",
+      "Enterprise Change Management",
+      "Organisational Culture & Behavioural Transformation",
+      "Operating Model Transformation",
+      "Human Capital & Workforce Transformation",
+      "Family Business Institutionalisation & Succession",
+      "Transformation Programme Management",
+      "Performance Management & Accountability Systems",
+      "Post-Merger & Acquisition Integration",
+      "Institutional Capacity & Capability Development",
     ],
     problemsSolved: [
-      "Slow, politicised decision-making and unclear executive accountability",
-      "Change fatigue and frontline resistance during major restructurings",
-      "Founder-dependency bottlenecks in growing or generational enterprises",
-      "Culture clashes stalling post-acquisition integration",
+      "Unclear organisational structures and overlapping responsibilities",
+      "Slow decision-making, fragmented accountability, and leadership misalignment",
+      "Excessive dependence on founders and resistance to change during restructuring",
+      "Weak governance, succession gaps, and post-acquisition culture integration",
     ],
     benefits: [
-      "Crisp governance charters, RACI clarity, and faster executive decisions",
-      "Sustained behavioural adoption across leadership and operational teams",
-      "Resilient institutional leadership pipelines ready for multi-generational scale",
+      "Improved organisational effectiveness, clearer responsibilities and execution",
+      "Stronger governance, accountability and leadership alignment",
+      "Successful change adoption and greater institutional resilience",
     ],
     process: [
       {
         phase: "01",
-        title: "Organisational Health Baseline",
+        title: "Organisational Assessment & Diagnosis",
         description:
-          "Diagnose decision bottlenecks, structural overlaps, capability gaps, and culture signals.",
+          "Examine existing structures, governance arrangements, leadership capabilities, operating model, workforce and organisational culture.",
       },
       {
         phase: "02",
-        title: "Governance & Structure Design",
+        title: "Transformation Strategy & Organisational Design",
         description:
-          "Redesign reporting lines, committees, charters, and executive incentive alignment.",
+          "Design future-state organisational structures, decision rights, operating models, workforce plans and transformation roadmaps.",
       },
       {
         phase: "03",
-        title: "Change Coalition & Communication",
+        title: "Transformation Implementation & Change Management",
         description:
-          "Equip leaders to sponsor change visibly with transparent stakeholder engagement.",
+          "Coordinate transformation programmes, stakeholder engagement, change communication and leadership alignment into new ways of working.",
       },
       {
         phase: "04",
-        title: "Institutionalisation",
+        title: "Institutionalisation & Performance Optimisation",
         description:
-          "Embed new rituals, talent systems, and performance reviews into daily operations.",
+          "Embed performance monitoring, governance reviews, culture adoption checks and continuous institutional improvement.",
       },
     ],
-    heroImageSrc: "/images/corporate/african-healthcare-director.jpg",
+    heroImageSrc: "/images/services/organisational-transformation-hero.jpg",
     relatedCaseStudySlugs: ["uk-healthcare-staffing-corridor-compliance"],
     relatedInsightSlugs: ["institutional-trust-in-high-growth-markets"],
     seo: {
       title: "Organisational Transformation | PBO Global Consults",
       description:
-        "Governance design, executive alignment, and change management for complex corporate and institutional transitions.",
+        "Organisational design, corporate governance, leadership alignment, culture change, and institutional transformation advisory.",
     },
   },
   {
