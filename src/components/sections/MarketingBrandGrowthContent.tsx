@@ -277,13 +277,13 @@ export function MarketingBrandGrowthContent() {
         <div className="pbo-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             <Reveal direction="left" className="lg:col-span-6">
-              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[10px] border border-[var(--border)] bg-[var(--navy-900)]">
+              <div className="relative aspect-square max-w-[520px] mx-auto w-full overflow-hidden rounded-[10px] border border-[var(--border)] bg-[var(--navy-900)]">
                 <Image
                   src={perspective.imageSrc}
                   alt={perspective.imageAlt}
                   fill
-                  sizes="(max-width: 1024px) 100vw, 560px"
-                  className="object-cover object-center"
+                  sizes="(max-width: 1024px) 100vw, 520px"
+                  className="object-cover object-[50%_15%]"
                 />
               </div>
             </Reveal>
