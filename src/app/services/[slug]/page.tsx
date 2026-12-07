@@ -10,6 +10,7 @@ import { CorporateFinanceContent } from "@/components/sections/CorporateFinanceC
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
 import { MarketingBrandGrowthContent } from "@/components/sections/MarketingBrandGrowthContent";
+import { OperationsManagementContent } from "@/components/sections/OperationsManagementContent";
 import { OrganisationalTransformationContent } from "@/components/sections/OrganisationalTransformationContent";
 import { SolarEnergyContent } from "@/components/sections/SolarEnergyContent";
 import { TechnologyDigitalContent } from "@/components/sections/TechnologyDigitalContent";
@@ -119,6 +120,7 @@ export default async function ServiceDetailPage({
         imagePosition={
           service.slug === "business-strategy" ||
           service.slug === "marketing-and-brand-growth" ||
+          service.slug === "operations-management" ||
           service.slug === "technology-and-digital-innovation" ||
           service.slug === "organisational-transformation" ||
           service.slug === "business-analytics" ||
@@ -138,6 +140,11 @@ export default async function ServiceDetailPage({
         />
       ) : service.slug === "marketing-and-brand-growth" ? (
         <MarketingBrandGrowthContent />
+      ) : service.slug === "operations-management" ? (
+        <OperationsManagementContent
+          relatedStudies={relatedStudies}
+          relatedInsights={relatedInsights}
+        />
       ) : service.slug === "technology-and-digital-innovation" ? (
         <TechnologyDigitalContent
           relatedStudies={relatedStudies}

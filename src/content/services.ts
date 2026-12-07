@@ -138,60 +138,67 @@ export const SERVICES: ServiceItem[] = [
     slug: "operations-management",
     title: "Operations Management",
     shortSummary:
-      "End-to-end operating discipline, supply-chain resilience, and cost structure optimisation at scale.",
+      "Building Operational Excellence Through Structure, Efficiency, and Control. Improving operating models, supply-chain resilience, procurement, and cost discipline.",
     overview:
-      "Strategy only compounds when operations deliver reliably under pressure. We redesign core workflows, procurement ecosystems, and service-delivery models to eliminate structural bottlenecks, protect unit margins, and build resilience against supply and demand shocks.",
+      "PBO Global Consults provides Operations Management advisory to help organisations improve the way they operate, allocate resources, manage processes, and deliver value.",
     offerings: [
-      "Target operating model (TOM) design and process re-engineering",
-      "Supply chain resilience, procurement governance, and vendor optimisation",
-      "Cost transformation and working-capital efficiency programmes",
-      "Service delivery standards, SLA governance, and quality management",
-      "Capital project delivery controls and operational PMO",
+      "Operational Strategy & Operating Model Design",
+      "Business Process Improvement & Re-engineering",
+      "Supply Chain Management & Resilience",
+      "Procurement & Vendor Management",
+      "Cost Optimisation & Operational Efficiency",
+      "Performance Management & KPI Frameworks",
+      "Service Delivery & Quality Management",
+      "Inventory & Resource Management",
+      "Project & Programme Operations Management",
+      "Operational Risk & Business Continuity",
+      "Organisational Workflow & Accountability Design",
+      "Continuous Improvement & Operational Transformation",
     ],
     problemsSolved: [
-      "Margin erosion driven by duplicative workflows and fragmented procurement",
-      "Chronic delivery delays, inventory imbalances, or vendor bottlenecks",
-      "Scaling friction where legacy processes break under higher transaction volumes",
-      "Limited visibility into operational unit costs and throughput bottlenecks",
+      "Rising operational costs, inefficient workflows, and duplicated administrative activities",
+      "Procurement inefficiencies, supply-chain disruptions, and inventory imbalances",
+      "Limited visibility into operating costs, productivity, and resource utilisation",
+      "Inadequate risk controls, business continuity plans, and operational execution",
     ],
     benefits: [
-      "Sustained operational cost efficiency without compromising service quality",
-      "Predictable delivery lead times and tighter working-capital discipline",
-      "Scalable processes supported by clear accountability and KPI cadence",
+      "Improved operational efficiency, stronger cost management, and reliable service delivery",
+      "Supply-chain resilience, stronger accountability, and improved management visibility",
+      "Scalable operating structures built for sustainable performance improvement",
     ],
     process: [
       {
         phase: "01",
-        title: "Value-Stream Mapping",
+        title: "Operational Diagnostic & Assessment",
         description:
-          "Trace end-to-end operational flows, cycle times, cost drivers, and failure points.",
+          "Evaluate operating model, processes, resource utilisation, procurement structures, supply-chain arrangements, and KPIs.",
       },
       {
         phase: "02",
-        title: "Operating Model Redesign",
+        title: "Operating Model & Process Redesign",
         description:
-          "Eliminate non-value steps, streamline handoffs, and strengthen supplier governance.",
+          "Streamline workflows, strengthen accountability, optimise resource allocation, and improve operational governance.",
       },
       {
         phase: "03",
-        title: "Pilot & Capability Transfer",
+        title: "Implementation & Capability Development",
         description:
-          "Validate redesigned workflows in live business units alongside frontline managers.",
+          "Translate recommendations into workflow improvements, procurement enhancements, controls, and capability transfer.",
       },
       {
         phase: "04",
-        title: "Continuous Performance Cadence",
+        title: "Performance Monitoring & Continuous Improvement",
         description:
-          "Embed visual management, SLA scorecards, and continuous improvement ownership.",
+          "Establish monitoring mechanisms, operational scorecards, reporting routines, and continuous review processes.",
       },
     ],
-    heroImageSrc: "/images/office-dubai.jpg",
+    heroImageSrc: "/images/services/operations-management-hero.jpg",
     relatedCaseStudySlugs: ["enterprise-logistics-overhaul-27-percent-waste-reduction"],
     relatedInsightSlugs: ["supply-chain-resilience-corridor-report"],
     seo: {
       title: "Operations Management Consulting | PBO Global Consults",
       description:
-        "Operating model redesign, supply chain resilience, and disciplined cost transformation for enterprise and public-sector leaders.",
+        "Building operational excellence through structure, efficiency, and control across operating models, supply chains, procurement, and process improvement.",
     },
   },
   {
