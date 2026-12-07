@@ -382,60 +382,67 @@ export const SERVICES: ServiceItem[] = [
     slug: "corporate-finance",
     title: "Corporate Finance",
     shortSummary:
-      "Capital structure advisory, financial modelling, balance-sheet resilience, and investor readiness.",
+      "Strategic Financial Advisory for Sustainable Business Growth. Financial strength is fundamental to organisational stability, competitiveness and long-term growth.",
     overview:
-      "Access to long-term capital requires both sound financial architecture and institutional credibility. We advise corporate boards, CFOs, and sponsors on capital structure optimisation, debt and equity readiness, treasury resilience, and complex financial modelling.",
+      "PBO Global Consults works with business owners, boards, chief financial officers, investors and institutional stakeholders to address complex financial requirements through structured corporate finance advisory, connecting financial strategy with commercial objectives.",
     offerings: [
-      "Capital structure optimisation and balance-sheet restructuring advisory",
-      "Investor-grade financial modelling and valuation analysis",
-      "Capital raising readiness (equity, debt, DFI, and blended finance)",
-      "Working capital, liquidity management, and FX risk frameworks",
-      "Financial governance, treasury controls, and board reporting enhancement",
+      "Capital Structure Optimisation",
+      "Financial Modelling & Forecasting",
+      "Capital Raising & Funding Advisory",
+      "Balance Sheet Restructuring & Financial Advisory",
+      "Working Capital & Liquidity Management",
+      "Business Valuation & Financial Assessment",
+      "Treasury Management & Financial Controls",
+      "Foreign Exchange & Financial Risk Management",
+      "Investment & Project Finance Advisory",
+      "Financial Due Diligence & Transaction Readiness",
+      "Financial Governance & Board Reporting",
+      "Post-Funding & Financial Performance Monitoring",
     ],
     problemsSolved: [
-      "Sub-optimal debt-equity mix straining cash flows during rate or FX volatility",
-      "Financial models that fail institutional investor or lender due diligence",
-      "Fragmented treasury visibility across multi-currency subsidiaries",
-      "Long fundraising timelines due to incomplete data-room and governance readiness",
+      "Unsustainable debt structures and excessive financing costs",
+      "Inadequate access to appropriate funding sources",
+      "Weak financial forecasting, cash flow visibility, and working capital constraints",
+      "Incomplete documentation, financial models, and treasury controls for fundraising",
     ],
     benefits: [
-      "Bankable, stress-tested financial projections aligned with institutional standards",
-      "Improved cost of capital and stronger lender/investor confidence",
-      "Resilient liquidity and FX risk governance across market cycles",
+      "Optimised capital structure balancing funding needs and growth priorities",
+      "Improved financial resilience, stronger visibility, and informed investment decisions",
+      "Greater investor and lender confidence across funding and due diligence processes",
     ],
     process: [
       {
         phase: "01",
-        title: "Balance-Sheet & Cash Diagnostic",
+        title: "Financial Position & Capital Diagnostic",
         description:
-          "Analyse capital structure, debt covenants, cash conversion, and FX exposure.",
+          "Examine financial position, capital structure, cash flow performance, funding requirements and financial risk exposures.",
       },
       {
         phase: "02",
-        title: "Integrated Financial Modelling",
+        title: "Financial Strategy & Capital Structuring",
         description:
-          "Construct dynamic 3-statement models with sensitivity and downside scenarios.",
+          "Translate diagnostic findings into a financial strategy aligned with commercial objectives, investment plans and long-term capital needs.",
       },
       {
         phase: "03",
-        title: "Structuring & Data-Room Readiness",
+        title: "Transaction Preparation & Execution Support",
         description:
-          "Prepare investment memoranda, governance documentation, and lender packages.",
+          "Support organisations in preparing for financing discussions, evaluating transaction options and organising due diligence documentation.",
       },
       {
         phase: "04",
-        title: "Transaction & Covenant Support",
+        title: "Financial Performance & Value Optimisation",
         description:
-          "Support executive teams through term-sheet evaluation and post-close reporting.",
+          "Strengthen financial oversight, covenant compliance and monitoring of capital and financing arrangements.",
       },
     ],
-    heroImageSrc: "/images/corporate/african-finance-director.jpg",
+    heroImageSrc: "/images/services/corporate-finance-hero.jpg",
     relatedCaseStudySlugs: ["debt-covenant-restructuring-commercial-liquidity"],
     relatedInsightSlugs: ["cross-border-corridor-strategy-2026"],
     seo: {
       title: "Corporate Finance Advisory | PBO Global Consults",
       description:
-        "Capital structure optimisation, institutional financial modelling, and fundraising readiness across Africa, MENA, and Europe.",
+        "Strategic corporate finance advisory covering capital structure optimisation, financial modelling, treasury management, and investment readiness.",
     },
   },
   {

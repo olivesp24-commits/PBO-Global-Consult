@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { BusinessRegistrationContent } from "@/components/sections/BusinessRegistrationContent";
 import { BusinessStrategyContent } from "@/components/sections/BusinessStrategyContent";
 import { CommercialRealEstateContent } from "@/components/sections/CommercialRealEstateContent";
+import { CorporateFinanceContent } from "@/components/sections/CorporateFinanceContent";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
 import { MarketingBrandGrowthContent } from "@/components/sections/MarketingBrandGrowthContent";
@@ -115,6 +116,7 @@ export default async function ServiceDetailPage({
         imagePosition={
           service.slug === "business-strategy" ||
           service.slug === "marketing-and-brand-growth" ||
+          service.slug === "corporate-finance" ||
           service.slug === "business-registration-and-corporate-affairs" ||
           service.slug === "commercial-real-estate-and-capital" ||
           service.slug === "solar-energy"
@@ -130,6 +132,11 @@ export default async function ServiceDetailPage({
         />
       ) : service.slug === "marketing-and-brand-growth" ? (
         <MarketingBrandGrowthContent />
+      ) : service.slug === "corporate-finance" ? (
+        <CorporateFinanceContent
+          relatedStudies={relatedStudies}
+          relatedInsights={relatedInsights}
+        />
       ) : service.slug === "business-registration-and-corporate-affairs" ? (
         <BusinessRegistrationContent />
       ) : service.slug === "commercial-real-estate-and-capital" ? (
