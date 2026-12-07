@@ -652,7 +652,7 @@ export const SERVICES: ServiceItem[] = [
           "Support implementation coordination, performance monitoring frameworks, and operational evaluation for long-term value.",
       },
     ],
-    heroImageSrc: "/images/services/solar-energy-hero.jpg",
+    heroImageSrc: "/images/services/solar-energy-storage.jpg",
     relatedCaseStudySlugs: [],
     relatedInsightSlugs: ["esg-capital-access-emerging-markets"],
     seo: {

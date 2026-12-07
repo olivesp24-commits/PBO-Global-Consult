@@ -107,9 +107,9 @@ export const SOLAR_ENERGY_CONTENT = {
     eyebrow: "04. Client Benefits & Storage Resilience",
     headline: "Reliable Energy. Stronger Operations. Sustainable Value.",
     intro: "Our solar energy engagements are designed to support:",
-    imageSrc: "/images/services/solar-energy-storage.jpg",
+    imageSrc: "/images/services/solar-energy-hero.jpg",
     imageAlt:
-      "Expansive utility-scale solar photovoltaic generation facility under clear skies",
+      "Commercial and industrial rooftop solar array supporting reliable facility energy operations",
     items: [
       {
         title: "Improved Energy Reliability",
