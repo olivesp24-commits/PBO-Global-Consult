@@ -6,60 +6,65 @@ export const SERVICES: ServiceItem[] = [
     slug: "business-strategy",
     title: "Business Strategy",
     shortSummary:
-      "Long-horizon corporate strategy, market entry architecture, and competitive positioning for decisive leadership.",
+      "Building Strategic Direction. Strengthening Competitive Advantage. Driving Sustainable Growth. We help organisations define their direction, identify growth opportunities, strengthen business models and translate strategic ambitions into measurable business results.",
     overview:
-      "Senior leaders face capital-allocation choices under macroeconomic volatility, shifting regulation, and intensifying competition. Our Business Strategy practice partners with boards and executive committees to define where to compete, how to win, and how to sequence execution for durable institutional value.",
+      "Business Strategy is more than planning for the future. It is about making the right decisions today, allocating resources effectively and building the capabilities required to compete, adapt and grow.",
     offerings: [
-      "Corporate & portfolio strategy formulation",
-      "Market entry, regional expansion, and corridor strategy (Africa, MENA, Europe)",
-      "Competitive intelligence and commercial due diligence",
-      "Business model architecture and revenue diversification",
-      "Board-level strategic planning retreats and scenario modelling",
+      "Corporate & Business Strategy",
+      "Business Growth & Expansion Strategy",
+      "Market Research & Competitive Intelligence",
+      "Market Entry & Regional Expansion",
+      "Business Model Development & Optimisation",
+      "Strategic Planning & Performance Management",
+      "Business Restructuring & Strategic Repositioning",
+      "Investment & Opportunity Assessment",
+      "Strategic Partnerships & Business Development",
+      "Board & Executive Strategy Advisory",
     ],
     problemsSolved: [
-      "Fragmented strategic priorities across business units or geographies",
-      "Stalled growth in core markets without a disciplined expansion thesis",
-      "Uncertain capital allocation amid currency, regulatory, or sector disruption",
-      "Disconnect between long-term board ambition and annual operating plans",
+      "Unclear business direction and fragmented organisational priorities",
+      "Stagnant revenue growth and limited expansion opportunities",
+      "Weak competitive positioning and declining market relevance",
+      "Business models that no longer support changing market realities",
     ],
     benefits: [
-      "Sharper capital allocation anchored in unit economics and risk-adjusted return",
-      "Board-aligned multi-year strategic roadmap with clear quarterly milestones",
-      "Defensible competitive positioning backed by primary market evidence",
+      "Strategic clarity with priorities aligned to ambitions and market realities",
+      "Sustainable business growth anchored in commercially viable opportunities",
+      "Stronger competitive positioning and disciplined resource allocation",
     ],
     process: [
       {
         phase: "01",
-        title: "Strategic Diagnostic",
+        title: "Business Diagnostic & Strategic Assessment",
         description:
-          "Baseline financial performance, competitive dynamics, capability gaps, and macro risk exposure.",
+          "Evaluate current position, business model, financial and operational performance, competitive environment, and internal capabilities.",
       },
       {
         phase: "02",
-        title: "Option Generation & Modelling",
+        title: "Opportunity Analysis & Strategy Development",
         description:
-          "Stress-test growth vectors, market-entry structures, and capital trade-offs across scenarios.",
+          "Identify growth opportunities, evaluate strategic alternatives, assess market potential, and develop practical options.",
       },
       {
         phase: "03",
-        title: "Strategic Choice & Alignment",
+        title: "Strategic Direction & Leadership Alignment",
         description:
-          "Build executive and board consensus around clear priorities, KPIs, and governance cadence.",
+          "Establish strategic priorities, define measurable objectives, and align leadership around a coherent direction.",
       },
       {
         phase: "04",
-        title: "Execution Architecture",
+        title: "Implementation & Performance Oversight",
         description:
-          "Translate strategic pillars into funded initiatives, owner scorecards, and PMO tracking.",
+          "Translate approved strategies into implementation roadmaps, performance indicators, and monitoring frameworks.",
       },
     ],
-    heroImageSrc: "/images/corporate/african-strategy-whiteboard.jpg",
+    heroImageSrc: "/images/services/business-strategy-hero.jpg",
     relatedCaseStudySlugs: ["debt-covenant-restructuring-commercial-liquidity"],
     relatedInsightSlugs: ["cross-border-corridor-strategy-2026"],
     seo: {
       title: "Business Strategy Advisory | PBO Global Consults",
       description:
-        "Corporate strategy, market entry, and portfolio architecture for CEOs, boards, and institutional investors across Abuja, Dubai, and London.",
+        "Building strategic direction, strengthening competitive advantage, and driving sustainable growth for businesses, investors, and institutions.",
     },
   },
   {

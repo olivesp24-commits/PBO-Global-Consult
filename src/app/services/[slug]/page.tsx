@@ -2,6 +2,7 @@ import { CheckCircle2 } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import { BusinessStrategyContent } from "@/components/sections/BusinessStrategyContent";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
 import { MarketingBrandGrowthContent } from "@/components/sections/MarketingBrandGrowthContent";
@@ -109,11 +110,19 @@ export default async function ServiceDetailPage({
         imageSrc={service.heroImageSrc}
         imageAlt={`${service.title} advisory practice`}
         imagePosition={
-          service.slug === "marketing-and-brand-growth" ? "center" : "upper"
+          service.slug === "business-strategy" ||
+          service.slug === "marketing-and-brand-growth"
+            ? "center"
+            : "upper"
         }
       />
 
-      {service.slug === "marketing-and-brand-growth" ? (
+      {service.slug === "business-strategy" ? (
+        <BusinessStrategyContent
+          relatedStudies={relatedStudies}
+          relatedInsights={relatedInsights}
+        />
+      ) : service.slug === "marketing-and-brand-growth" ? (
         <MarketingBrandGrowthContent />
       ) : (
         <>
