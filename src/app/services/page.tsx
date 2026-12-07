@@ -11,7 +11,7 @@ import { SITE_CONFIG } from "@/content/site";
 export const metadata: Metadata = {
   title: "Advisory Services | PBO Global Consults",
   description:
-    "Explore PBO Global Consults' ten core advisory practices: Business Strategy, Marketing & Brand Growth, Operations, Technology & Digital Innovation, Organisational Transformation, Business Analytics, Corporate Finance, M&A, Sustainability & ESG, and Solar Energy.",
+    "Explore PBO Global Consults' ten core advisory practices: Business Strategy, Marketing & Brand Growth, Operations, Technology & Digital Innovation, Organisational Transformation, Business Analytics, Corporate Finance, M&A, Commercial Real Estate & Capital, and Solar Energy.",
 };
 
 const WORK_PROCESS = [

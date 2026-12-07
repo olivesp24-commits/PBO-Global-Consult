@@ -501,63 +501,63 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     numeral: "09",
-    slug: "sustainability-and-esg",
-    title: "Sustainability & ESG",
+    slug: "commercial-real-estate-and-capital",
+    title: "Commercial Real Estate & Capital",
     shortSummary:
-      "Bankable ESG frameworks, transition strategy, regulatory alignment, and measurable impact governance.",
+      "Restructuring $6.8M in real estate debt to strengthen development financing, optimise debt servicing, and unlock capital liquidity across West Africa.",
     overview:
-      "Global capital markets, development finance institutions, and multinational supply chains increasingly price sustainability into cost of capital and market access. We help organisations move beyond compliance checklists to embed credible ESG governance, decarbonisation pathways, and measurable social impact.",
+      "PBO Global Consults provided strategic corporate finance and capital restructuring support, helping a commercial real estate group reposition $6.8 million in expensive short-term debt into a more sustainable medium-term financing arrangement and reduce blended debt servicing interest by 450 basis points.",
     offerings: [
-      "Materiality assessments and board-level ESG strategy",
-      "ISSB / CSRD / GRI-aligned reporting readiness and governance",
-      "Climate transition planning and decarbonisation roadmaps",
-      "Sustainable finance and green/social bond framework advisory",
-      "Supply-chain ESG due diligence and community impact architecture",
+      "Capital and Debt Assessment",
+      "Development Liquidity Analysis",
+      "Financing Strategy & Refinancing Evaluation",
+      "Lender Engagement & Debt Structuring Support",
+      "Rolling 13-Week Cash Flow Forecasting & Executive Oversight",
     ],
     problemsSolved: [
-      "Fragmented sustainability reporting failing international investor scrutiny",
-      "Inability to unlock green, blended, or DFI-backed financing pools",
-      "Exposure to cross-border regulatory shifts across UK, EU, and MENA markets",
-      "ESG commitments disconnected from core operational KPIs and budgets",
+      "Expensive short-term financing increasing the cost of ongoing property development",
+      "Restricted development liquidity constraining working capital for construction expenditure",
+      "Capital allocation pressure across active development priorities",
+      "Project funding uncertainty from mismatched short-term debt obligations and longer-term development cycles",
     ],
     benefits: [
-      "Credible, audit-ready ESG governance aligned with international standards",
-      "Improved access to sustainable and institutional capital corridors",
-      "Operational resilience through energy, resource, and governance discipline",
+      "$6.8M in real estate debt restructured into a sustainable medium-term financing facility",
+      "450 basis points reduction in blended debt servicing interest",
+      "13-week rolling liquidity forecasting and stress-testing framework embedded in board oversight",
     ],
     process: [
       {
         phase: "01",
-        title: "Materiality & Baseline Audit",
+        title: "Capital and Debt Assessment",
         description:
-          "Map material environmental, social, and governance risks across operations and value chain.",
+          "Reviewed existing credit facilities, financing obligations and debt servicing requirements to identify restructuring opportunities.",
       },
       {
         phase: "02",
-        title: "Strategy & Target Setting",
+        title: "Development Liquidity Analysis",
         description:
-          "Establish realistic, science- and capital-aligned KPIs and transition pathways.",
+          "Developed a rolling 13-week cash flow and liquidity stress-testing model to assess funding requirements and pressure points.",
       },
       {
         phase: "03",
-        title: "Governance & Data Controls",
+        title: "Financing Strategy & Lender Engagement",
         description:
-          "Embed board oversight, policy frameworks, and auditable ESG data collection.",
+          "Evaluated refinancing structures and prepared financial models to facilitate lender negotiations and strengthen refinancing terms.",
       },
       {
         phase: "04",
-        title: "Disclosure & Capital Alignment",
+        title: "Executive Financial Oversight",
         description:
-          "Publish investor-grade disclosures and align initiatives with sustainable financing.",
+          "Embedded rolling liquidity reporting into executive board reporting processes for capital allocation and financing governance.",
       },
     ],
-    heroImageSrc: "/images/corporate/african-global-corridor.jpg",
-    relatedCaseStudySlugs: ["enterprise-logistics-overhaul-27-percent-waste-reduction"],
-    relatedInsightSlugs: ["esg-capital-access-emerging-markets"],
+    heroImageSrc: "/images/services/commercial-real-estate-hero.jpg",
+    relatedCaseStudySlugs: ["debt-covenant-restructuring-commercial-liquidity"],
+    relatedInsightSlugs: ["cross-border-corridor-strategy-2026"],
     seo: {
-      title: "Sustainability & ESG Advisory | PBO Global Consults",
+      title: "Commercial Real Estate & Capital | PBO Global Consults",
       description:
-        "ESG strategy, regulatory reporting readiness, and sustainable capital advisory across Africa, MENA, and Europe.",
+        "Restructuring $6.8M in real estate debt to strengthen development financing and unlock capital liquidity across West Africa.",
     },
   },
   {

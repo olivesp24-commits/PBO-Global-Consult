@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { BusinessStrategyContent } from "@/components/sections/BusinessStrategyContent";
+import { CommercialRealEstateContent } from "@/components/sections/CommercialRealEstateContent";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
 import { MarketingBrandGrowthContent } from "@/components/sections/MarketingBrandGrowthContent";
@@ -113,6 +114,7 @@ export default async function ServiceDetailPage({
         imagePosition={
           service.slug === "business-strategy" ||
           service.slug === "marketing-and-brand-growth" ||
+          service.slug === "commercial-real-estate-and-capital" ||
           service.slug === "solar-energy"
             ? "center"
             : "upper"
@@ -126,6 +128,8 @@ export default async function ServiceDetailPage({
         />
       ) : service.slug === "marketing-and-brand-growth" ? (
         <MarketingBrandGrowthContent />
+      ) : service.slug === "commercial-real-estate-and-capital" ? (
+        <CommercialRealEstateContent />
       ) : service.slug === "solar-energy" ? (
         <SolarEnergyContent
           relatedStudies={relatedStudies}
