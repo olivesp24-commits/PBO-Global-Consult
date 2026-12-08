@@ -2,6 +2,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes } from "react";
+import { AnimatedButtonLabel } from "@/components/ui/AnimatedButtonLabel";
 import { cn } from "@/lib/utils";
 
 /**
@@ -65,7 +66,7 @@ export function Button({
       )}
       {...props}
     >
-      <span>{children}</span>
+      <AnimatedButtonLabel>{children}</AnimatedButtonLabel>
       {withArrow && (
         <ArrowRight
           className="h-4 w-4 stroke-[1.75] transition-transform duration-500 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1.5"
@@ -104,7 +105,7 @@ export function ButtonLink({
       )}
       {...props}
     >
-      <span>{children}</span>
+      <AnimatedButtonLabel>{children}</AnimatedButtonLabel>
       {withArrow && (
         <ArrowRight
           className="h-4 w-4 stroke-[1.75] transition-transform duration-500 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1.5"

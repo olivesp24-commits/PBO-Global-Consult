@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Reveal } from "@/components/ui/Reveal";
 import { cn } from "@/lib/utils";
 
 export function Eyebrow({
@@ -14,7 +15,7 @@ export function Eyebrow({
     <p
       className={cn(
         "type-eyebrow",
-        inverse ? "text-[var(--gold-500)]" : "text-[var(--gold-700)]",
+        inverse ? "text-[var(--gold-400)]" : "text-[var(--gold-700)]",
         className
       )}
     >
@@ -101,6 +102,38 @@ export function SectionHeader({
   action?: ReactNode;
   className?: string;
 }) {
+  const headerContent = (
+    <>
+      <Reveal delay={0} duration={0.8}>
+        <Eyebrow inverse={inverse}>{eyebrow}</Eyebrow>
+      </Reveal>
+      <Reveal mask delay={0.08} duration={0.9}>
+        <h2
+          className={cn(
+            "type-h2 mt-3",
+            inverse ? "text-[#F4F8F6]" : "text-[var(--navy-900)]"
+          )}
+        >
+          {title}
+        </h2>
+      </Reveal>
+      {description ? (
+        <Reveal delay={0.16} duration={0.9}>
+          <p
+            className={cn(
+              "type-body mt-4 pbo-reading",
+              inverse
+                ? "text-[var(--text-inverse-muted)]"
+                : "text-[var(--text-muted)]"
+            )}
+          >
+            {description}
+          </p>
+        </Reveal>
+      ) : null}
+    </>
+  );
+
   if (align === "split") {
     return (
       <div
@@ -110,57 +143,17 @@ export function SectionHeader({
           className
         )}
       >
-        <div className="max-w-2xl">
-          <Eyebrow inverse={inverse}>{eyebrow}</Eyebrow>
-          <h2
-            className={cn(
-              "type-h2 mt-3",
-              inverse ? "text-[var(--ivory-50)]" : "text-[var(--navy-900)]"
-            )}
-          >
-            {title}
-          </h2>
-          {description ? (
-            <p
-              className={cn(
-                "type-body mt-4 pbo-reading",
-                inverse
-                  ? "text-[var(--text-inverse-muted)]"
-                  : "text-[var(--text-muted)]"
-              )}
-            >
-              {description}
-            </p>
-          ) : null}
-        </div>
-        {action ? <div className="shrink-0">{action}</div> : null}
+        <div className="max-w-2xl">{headerContent}</div>
+        {action ? (
+          <Reveal delay={0.22} duration={0.85} className="shrink-0">
+            {action}
+          </Reveal>
+        ) : null}
       </div>
     );
   }
 
   return (
-    <div className={cn("max-w-3xl mb-12", className)}>
-      <Eyebrow inverse={inverse}>{eyebrow}</Eyebrow>
-      <h2
-        className={cn(
-          "type-h2 mt-3",
-          inverse ? "text-[var(--ivory-50)]" : "text-[var(--navy-900)]"
-        )}
-      >
-        {title}
-      </h2>
-      {description ? (
-        <p
-          className={cn(
-            "type-body mt-4 pbo-reading",
-            inverse
-              ? "text-[var(--text-inverse-muted)]"
-              : "text-[var(--text-muted)]"
-          )}
-        >
-          {description}
-        </p>
-      ) : null}
-    </div>
+    <div className={cn("max-w-3xl mb-12", className)}>{headerContent}</div>
   );
 }

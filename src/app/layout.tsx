@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { PageScope } from "@/components/layout/PageScope";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { SITE_CONFIG } from "@/content/site";
 import "./globals.css";
@@ -109,8 +110,8 @@ export default function RootLayout({
 
         <Header />
 
-        <main id="main-content" className="flex-1">
-          {children}
+        <main id="main-content" className="flex-1 flex flex-col">
+          <PageScope>{children}</PageScope>
         </main>
 
         <Footer />
