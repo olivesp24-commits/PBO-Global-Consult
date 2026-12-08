@@ -1,5 +1,6 @@
 import { CheckCircle2 } from "lucide-react";
 import Image from "next/image";
+import { StickyScrollSpotlight } from "@/components/sections/StickyScrollSpotlight";
 import { ButtonLink } from "@/components/ui/Button";
 import { CaseStudyCard, InsightCard } from "@/components/ui/Cards";
 import { Eyebrow, SectionHeader } from "@/components/ui/Primitives";
@@ -207,72 +208,24 @@ export function BusinessAnalyticsContent({
         </div>
       </section>
 
-      {/* 5. Our Approach */}
-      <section className="bg-[var(--surface)] pbo-section border-b border-[var(--border)]">
-        <div className="pbo-container">
-          <Reveal>
-            <div className="max-w-3xl">
-              <Eyebrow>{approach.eyebrow}</Eyebrow>
-              <h2 className="type-h2 mt-3 text-[var(--navy-900)]">
-                {approach.headline}
-              </h2>
-              <p className="type-body-lg mt-4 text-[var(--text-muted)] pbo-reading">
-                {approach.intro}
-              </p>
-            </div>
-          </Reveal>
-
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
-            {approach.phases.map((step, idx) => (
-              <Reveal key={step.phase} delay={idx * 0.08}>
-                <div className="flex h-full flex-col justify-between rounded-[10px] border border-[var(--border)] bg-[var(--ivory-50)] p-7 transition-all duration-500 hover:-translate-y-1 hover:border-[var(--gold-500)]">
-                  <div>
-                    <span className="font-mono text-[12px] font-semibold text-[var(--gold-700)]">
-                      PHASE {step.phase}
-                    </span>
-                    <h3 className="type-h4 mt-2 text-[var(--navy-900)]">
-                      {step.title}
-                    </h3>
-                    <p className="mt-1 text-[14px] font-semibold text-[var(--gold-700)]">
-                      {step.subtitle}
-                    </p>
-                    <p className="type-small mt-3 text-[var(--text-muted)] leading-relaxed">
-                      {step.description}
-                    </p>
-
-                    <p className="mt-4 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[var(--navy-900)]">
-                      Key activities
-                    </p>
-                    <ul className="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-2">
-                      {step.activities.map((activity) => (
-                        <li
-                          key={activity}
-                          className="type-small flex items-start gap-2 text-[var(--ink-600)]"
-                        >
-                          <span
-                            aria-hidden="true"
-                            className="mt-2 h-1.5 w-1.5 shrink-0 bg-[var(--gold-700)]"
-                          />
-                          <span>{activity}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="mt-5 border-t border-[var(--border)] pt-4">
-                    <p className="type-small text-[var(--ink-900)]">
-                      <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[var(--gold-700)]">
-                        Outcome:{" "}
-                      </span>
-                      {step.outcome}
-                    </p>
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* 5. Our Approach (Sticky Spotlight) */}
+      <StickyScrollSpotlight
+        eyebrow={approach.eyebrow}
+        headline={approach.headline}
+        intro={approach.intro}
+        background="surface"
+        steps={approach.phases.map((step) => ({
+          id: `ba-phase-${step.phase}`,
+          badge: `PHASE ${step.phase}`,
+          title: step.title,
+          subtitle: step.subtitle,
+          description: step.description,
+          activitiesHeading: "Key activities",
+          activities: step.activities,
+          highlightLabel: "Outcome:",
+          highlightText: step.outcome,
+        }))}
+      />
 
       {/* 6. Who We Serve */}
       <section className="bg-[var(--ivory-50)] pbo-section border-b border-[var(--border)]">

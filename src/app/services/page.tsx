@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
+import { StickyScrollSpotlight } from "@/components/sections/StickyScrollSpotlight";
 import { Accordion } from "@/components/ui/Accordion";
 import { DownloadCard, ServiceCard } from "@/components/ui/Cards";
 import { Eyebrow, SectionHeader } from "@/components/ui/Primitives";
@@ -95,36 +96,19 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* FTI Work Process 4-Step Band */}
-      <section className="bg-[var(--navy-900)] text-[var(--ivory-50)] pbo-section">
-        <div className="pbo-container">
-          <Reveal>
-            <SectionHeader
-              eyebrow="Our Work Process"
-              title="A disciplined four-step path from ambiguity to measurable ROI."
-              inverse
-            />
-          </Reveal>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {WORK_PROCESS.map((item, idx) => (
-              <Reveal key={item.step} delay={idx * 0.08}>
-                <div className="h-full rounded-[10px] border border-[var(--border-inverse)] bg-[var(--navy-950)]/60 p-7 transition-all duration-500 hover:-translate-y-1 hover:border-[var(--gold-500)]">
-                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-tl-[8px] rounded-br-[8px] bg-[var(--gold-500)] font-mono text-[13px] font-semibold text-[var(--navy-950)]">
-                    {item.step}
-                  </span>
-                  <h3 className="type-h3 mt-5 text-[var(--ivory-50)]">
-                    {item.title}
-                  </h3>
-                  <p className="type-small mt-3 text-[var(--text-inverse-muted)]">
-                    {item.description}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* FTI Work Process 4-Step Sticky Spotlight */}
+      <StickyScrollSpotlight
+        eyebrow="Our Work Process"
+        headline="A disciplined four-step path from ambiguity to measurable ROI."
+        intro="Every mandate follows a structured partner-led progression built for board accountability and operational longevity."
+        background="navy"
+        steps={WORK_PROCESS.map((item) => ({
+          id: `process-${item.step}`,
+          badge: `STEP ${item.step}`,
+          title: item.title,
+          description: item.description,
+        }))}
+      />
 
       {/* Engagement Methodology & FAQ */}
       <section className="bg-[var(--surface)] pbo-section border-t border-[var(--border)]">

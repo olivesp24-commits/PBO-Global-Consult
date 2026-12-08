@@ -1,5 +1,6 @@
 import { CheckCircle2 } from "lucide-react";
 import Image from "next/image";
+import { StickyScrollSpotlight } from "@/components/sections/StickyScrollSpotlight";
 import { ButtonLink } from "@/components/ui/Button";
 import { CaseStudyCard, InsightCard } from "@/components/ui/Cards";
 import { Eyebrow, SectionHeader } from "@/components/ui/Primitives";
@@ -155,62 +156,23 @@ export function BusinessStrategyContent({
         </div>
       </section>
 
-      {/* 4. Growth, Expansion & Four-Stage Approach (Image 3) */}
-      <section className="bg-[var(--surface)] pbo-section border-b border-[var(--border)]">
-        <div className="pbo-container">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <Reveal direction="left" className="lg:col-span-6">
-              <Eyebrow>{approach.eyebrow}</Eyebrow>
-              <h2 className="type-h2 mt-3 text-[var(--navy-900)]">
-                {approach.headline}
-              </h2>
-              <p className="type-body-lg mt-5 text-[var(--text-muted)] pbo-reading">
-                {approach.intro}
-              </p>
-            </Reveal>
-
-            <Reveal direction="right" delay={0.08} className="lg:col-span-6">
-              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[10px] border border-[var(--border)] bg-[var(--navy-900)]">
-                <Image
-                  src={approach.imageSrc}
-                  alt={approach.imageAlt}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 560px"
-                  className="object-cover object-center"
-                />
-              </div>
-            </Reveal>
-          </div>
-
-          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {approach.steps.map((step, idx) => (
-              <Reveal key={step.phase} delay={idx * 0.08}>
-                <div className="flex h-full flex-col justify-between rounded-[10px] border border-[var(--border)] bg-[var(--ivory-50)] p-7 transition-all duration-500 hover:-translate-y-1 hover:border-[var(--gold-500)]">
-                  <div>
-                    <span className="font-mono text-[12px] font-semibold text-[var(--gold-700)]">
-                      PHASE {step.phase}
-                    </span>
-                    <h3 className="type-h4 mt-2 text-[var(--navy-900)]">
-                      {step.title}
-                    </h3>
-                    <p className="type-small mt-3 text-[var(--text-muted)] leading-relaxed">
-                      {step.description}
-                    </p>
-                  </div>
-                  <div className="mt-5 border-t border-[var(--border)] pt-4">
-                    <p className="type-small text-[var(--ink-900)]">
-                      <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[var(--gold-700)]">
-                        Key Focus:{" "}
-                      </span>
-                      {step.keyFocus}
-                    </p>
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* 4. Growth, Expansion & Four-Stage Approach (Sticky Spotlight) */}
+      <StickyScrollSpotlight
+        eyebrow={approach.eyebrow}
+        headline={approach.headline}
+        intro={approach.intro}
+        imageSrc={approach.imageSrc}
+        imageAlt={approach.imageAlt}
+        background="surface"
+        steps={approach.steps.map((step) => ({
+          id: `bs-phase-${step.phase}`,
+          badge: `PHASE ${step.phase}`,
+          title: step.title,
+          description: step.description,
+          highlightLabel: "Key Focus:",
+          highlightText: step.keyFocus,
+        }))}
+      />
 
       {/* 5. Strategic Outcomes / Client Benefits (Image 4) */}
       <section className="bg-[var(--navy-900)] text-[var(--ivory-50)] pbo-section border-b border-[var(--border-inverse)]">

@@ -1,5 +1,6 @@
 import { CheckCircle2 } from "lucide-react";
 import Image from "next/image";
+import { StickyScrollSpotlight } from "@/components/sections/StickyScrollSpotlight";
 import { ButtonLink } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Primitives";
 import { Reveal } from "@/components/ui/Reveal";
@@ -150,40 +151,19 @@ export function MarketingBrandGrowthContent() {
         </div>
       </section>
 
-      {/* 4. Our Approach */}
-      <section className="bg-[var(--surface)] pbo-section border-b border-[var(--border)]">
-        <div className="pbo-container">
-          <Reveal>
-            <div className="max-w-3xl">
-              <Eyebrow>{approach.eyebrow}</Eyebrow>
-              <h2 className="type-h2 mt-3 text-[var(--navy-900)]">
-                {approach.headline}
-              </h2>
-              <p className="type-body-lg mt-4 text-[var(--text-muted)] pbo-reading">
-                {approach.intro}
-              </p>
-            </div>
-          </Reveal>
-
-          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {approach.steps.map((step, idx) => (
-              <Reveal key={step.phase} delay={idx * 0.08}>
-                <div className="h-full rounded-[10px] border border-[var(--border)] bg-[var(--ivory-50)] p-7 transition-all duration-500 hover:-translate-y-1 hover:border-[var(--gold-500)]">
-                  <span className="font-mono text-[12px] font-semibold text-[var(--gold-700)]">
-                    STAGE {step.phase}
-                  </span>
-                  <h3 className="type-h4 mt-2 text-[var(--navy-900)]">
-                    {step.title}
-                  </h3>
-                  <p className="type-small mt-3 text-[var(--text-muted)] leading-relaxed">
-                    {step.description}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* 4. Our Approach (Sticky Spotlight) */}
+      <StickyScrollSpotlight
+        eyebrow={approach.eyebrow}
+        headline={approach.headline}
+        intro={approach.intro}
+        background="surface"
+        steps={approach.steps.map((step) => ({
+          id: `mbg-stage-${step.phase}`,
+          badge: `STAGE ${step.phase}`,
+          title: step.title,
+          description: step.description,
+        }))}
+      />
 
       {/* 5. The Value We Deliver — Strengthened Outcomes Section (Image 3) */}
       <section className="bg-[var(--navy-900)] text-[var(--ivory-50)] pbo-section border-b border-[var(--border-inverse)]">

@@ -5,6 +5,7 @@ import { ClientLogosSection } from "@/components/sections/ClientLogosSection";
 import { CTABand } from "@/components/sections/CTABand";
 import { HeroImage } from "@/components/sections/HeroImage";
 import { LeadershipSection } from "@/components/sections/LeadershipSection";
+import { StickyScrollSpotlight } from "@/components/sections/StickyScrollSpotlight";
 import { DownloadCard } from "@/components/ui/Cards";
 import { Eyebrow, SectionHeader } from "@/components/ui/Primitives";
 import { Reveal } from "@/components/ui/Reveal";
@@ -183,32 +184,23 @@ export default function AboutPage() {
               ))}
             </Reveal>
           </div>
-
-          <div className="mt-14 border-t border-[var(--border)] pt-12">
-            <Eyebrow>How We Operate</Eyebrow>
-            <h3 className="type-h2 mt-2 text-[var(--navy-900)]">
-              Four Non-Negotiable Leadership Principles
-            </h3>
-            <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {ABOUT_CONTENT.leadershipPrinciples.map((item, idx) => (
-                <Reveal key={item.code} delay={idx * 0.08}>
-                  <div className="h-full rounded-[10px] border border-[var(--border)] bg-[var(--ivory-50)] p-6 transition-all duration-500 hover:-translate-y-1 hover:border-[var(--gold-500)]">
-                    <span className="font-mono text-[12px] text-[var(--gold-700)]">
-                      PRINCIPLE {item.code}
-                    </span>
-                    <h4 className="type-h4 mt-3 text-[var(--navy-900)]">
-                      {item.title}
-                    </h4>
-                    <p className="type-small mt-2.5 text-[var(--text-muted)]">
-                      {item.description}
-                    </p>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          </div>
         </div>
       </section>
+
+      <StickyScrollSpotlight
+        eyebrow="How We Operate"
+        headline="Four Non-Negotiable Leadership Principles"
+        intro="Every cross-border mandate across Abuja, Dubai, and London is anchored by four institutional operating disciplines."
+        background="ivory"
+        imageSrc="/images/corporate/african-team-collaboration.jpg"
+        imageAlt="PBO Global Consults senior advisory session"
+        steps={ABOUT_CONTENT.leadershipPrinciples.map((item) => ({
+          id: `principle-${item.code}`,
+          badge: `PRINCIPLE ${item.code}`,
+          title: item.title,
+          description: item.description,
+        }))}
+      />
 
       {/* FTI `.team_box.style_one` Leadership Section */}
       <LeadershipSection />

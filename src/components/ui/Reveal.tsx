@@ -5,6 +5,11 @@ import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
+/**
+ * Scroll-triggered upward fade reveal matching the reference `/about` scroll rhythm
+ * (`opacity: 0, translateY(40px)` -> `opacity: 1, transform: none`), with optional
+ * inner-page masked glide for headlines.
+ */
 export function Reveal({
   children,
   delay = 0,
@@ -28,7 +33,7 @@ export function Reveal({
     return <div className={className}>{children}</div>;
   }
 
-  // Inner pages adopt NYEIB masked text-reveal motion & quintic ease [0.16, 1, 0.3, 1]
+  // Inner pages support masked text-reveal glides with quintic ease [0.16, 1, 0.3, 1]
   if (isInner && mask) {
     return (
       <div className={cn("overflow-hidden pb-[0.15em] -mb-[0.15em]", className)}>
@@ -49,26 +54,21 @@ export function Reveal({
     );
   }
 
-  const initialOffset =
-    direction === "up"
-      ? { opacity: 0, y: isInner ? 22 : 24 }
-      : direction === "left"
-      ? { opacity: 0, x: -24 }
-      : direction === "right"
-      ? { opacity: 0, x: 24 }
-      : { opacity: 0 };
+  // Unified `/about`-style scroll reveal: crisp upward 40px fade glide across all sections
+  const initialState =
+    direction === "fade" ? { opacity: 0 } : { opacity: 0, y: 40 };
 
   return (
     <motion.div
-      initial={initialOffset}
-      whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, margin: "-50px" }}
+      initial={initialState}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.12 }}
       transition={{
-        duration: duration ?? (isInner ? 0.85 : 0.55),
+        duration: duration ?? 0.78,
         delay,
-        ease: isInner ? [0.16, 1, 0.3, 1] : [0.2, 0, 0, 1],
+        ease: [0.16, 1, 0.3, 1],
       }}
-      className={className}
+      className={cn("will-change-transform", className)}
     >
       {children}
     </motion.div>

@@ -110,17 +110,19 @@ export default function HomePage() {
       {/* 3. Our Thinking: Asymmetric Editorial Grid (Deloitte "Our thinking / The latest" pattern) */}
       <section className="bg-[var(--ivory-50)] pbo-section border-b border-[var(--border)]">
         <div className="pbo-container">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between mb-10">
-            <div>
-              <Eyebrow>Our Thinking</Eyebrow>
-              <h2 className="type-h2 mt-2 text-[var(--navy-900)]">
-                The latest from PBO Global Consults
-              </h2>
+          <Reveal>
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between mb-10">
+              <div>
+                <Eyebrow>Our Thinking</Eyebrow>
+                <h2 className="type-h2 mt-2 text-[var(--navy-900)]">
+                  The latest from PBO Global Consults
+                </h2>
+              </div>
+              <ButtonLink href="/insights" variant="link" withArrow>
+                Explore all insights
+              </ButtonLink>
             </div>
-            <ButtonLink href="/insights" variant="link" withArrow>
-              Explore all insights
-            </ButtonLink>
-          </div>
+          </Reveal>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             {/* Featured Lead Perspective (Left 6 Columns) */}
@@ -212,17 +214,19 @@ export default function HomePage() {
       {/* 4. Our Work: Dark Navy Case Impact Band (Deloitte "Our work" pattern) */}
       <section className="bg-[var(--navy-950)] text-[var(--ivory-50)] pbo-section">
         <div className="pbo-container">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between mb-10">
-            <div>
-              <Eyebrow inverse>Our Work</Eyebrow>
-              <h2 className="type-h2 mt-2 text-[var(--ivory-50)]">
-                Measurable impact across high-stakes mandates
-              </h2>
+          <Reveal>
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between mb-10">
+              <div>
+                <Eyebrow inverse>Our Work</Eyebrow>
+                <h2 className="type-h2 mt-2 text-[var(--ivory-50)]">
+                  Measurable impact across high-stakes mandates
+                </h2>
+              </div>
+              <ButtonLink href="/case-studies" variant="link-inverse" withArrow>
+                View all case studies
+              </ButtonLink>
             </div>
-            <ButtonLink href="/case-studies" variant="link-inverse" withArrow>
-              View all case studies
-            </ButtonLink>
-          </div>
+          </Reveal>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {featuredStudies.map((study, idx) => (

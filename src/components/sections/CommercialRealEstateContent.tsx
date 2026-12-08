@@ -1,5 +1,6 @@
 import { CheckCircle2 } from "lucide-react";
 import Image from "next/image";
+import { StickyScrollSpotlight } from "@/components/sections/StickyScrollSpotlight";
 import { Eyebrow } from "@/components/ui/Primitives";
 import { Reveal } from "@/components/ui/Reveal";
 import { COMMERCIAL_REAL_ESTATE_CONTENT } from "@/content/commercial-real-estate-capital";
@@ -201,43 +202,19 @@ export function CommercialRealEstateContent() {
         </div>
       </section>
 
-      {/* 04. Strategy Implemented */}
-      <section className="bg-[var(--ivory-50)] pbo-section border-b border-[var(--border)]">
-        <div className="pbo-container">
-          <Reveal>
-            <div className="max-w-3xl">
-              <Eyebrow>{strategyImplemented.eyebrow}</Eyebrow>
-              <h2 className="type-h2 mt-3 text-[var(--navy-900)]">
-                {strategyImplemented.headline}
-              </h2>
-              <p className="type-body-lg mt-4 text-[var(--text-muted)] pbo-reading">
-                {strategyImplemented.intro}
-              </p>
-              <p className="mt-5 font-mono text-[12px] font-semibold uppercase tracking-[0.14em] text-[var(--gold-700)]">
-                {strategyImplemented.leadIn}
-              </p>
-            </div>
-          </Reveal>
-
-          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {strategyImplemented.steps.map((step, idx) => (
-              <Reveal key={step.numeral} delay={(idx % 3) * 0.08}>
-                <div className="h-full rounded-[10px] border border-[var(--border)] bg-[var(--surface)] p-7 transition-all duration-500 hover:-translate-y-1 hover:border-[var(--gold-500)]">
-                  <span className="font-mono text-[12px] font-semibold text-[var(--gold-700)]">
-                    MEASURE {step.numeral}
-                  </span>
-                  <h3 className="type-h4 mt-2 text-[var(--navy-900)]">
-                    {step.title}
-                  </h3>
-                  <p className="type-small mt-3 text-[var(--text-muted)] leading-relaxed">
-                    {step.description}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* 04. Strategy Implemented (Sticky Spotlight) */}
+      <StickyScrollSpotlight
+        eyebrow={strategyImplemented.eyebrow}
+        headline={strategyImplemented.headline}
+        intro={`${strategyImplemented.intro} — ${strategyImplemented.leadIn}`}
+        background="ivory"
+        steps={strategyImplemented.steps.map((step) => ({
+          id: `cre-measure-${step.numeral}`,
+          badge: `MEASURE ${step.numeral}`,
+          title: step.title,
+          description: step.description,
+        }))}
+      />
 
       {/* 05. Measurable Results */}
       <section className="bg-[var(--navy-900)] text-[var(--ivory-50)] pbo-section border-b border-[var(--border-inverse)]">
